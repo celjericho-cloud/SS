@@ -1,6 +1,6 @@
 # Completed lesson inventory
 
-The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF, plus the separate seven-page Mark 6:30–44 lesson added November 2, 2026. Page ranges refer to each named source.
+The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and three subsequent lessons supplied separately. Source page ranges refer to each named PDF.
 
 | # | Lesson | Scripture | Source | PDF pages | Connections |
 |---|---|---|---|---|---|
@@ -20,6 +20,12 @@ The study includes all 16 completed lessons from the original 69-page Book of Ma
 | 14 | Rejection + The Mission of the Twelve | Mark 6:1-13 | Book of Mark Series | 59–60 | 7 |
 | 15 | The Death of John the Baptist | Mark 6:14-29 | Book of Mark Series | 63–66 | 7 |
 | 16 | Feeding of the 5,000 | Mark 6:30-44 | Mark 6:30–44 lesson | 1–7 | 9 |
-| 17 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
+| 17 | Jesus Walks on Water | Mark 6:45-56 | Mark 6:45–56 lesson | 1–4 | 6 |
+| 18 | Clean Hands, Dirty Hearts | Mark 7:1-23 | Clean Hands, Dirty Hearts lesson | 5–6 | 6 |
+| 19 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
 
-The feeding lesson preserves the manuscript’s three-part argument, the distinction between Christ’s sufficiency and guaranteed freedom from suffering, the challenge to seek satisfaction in Christ, and the closing Psalm 23 reading. Repeated export blocks are consolidated. Its prose is adapted into teaching bullets rather than replaced with a short summary.
+## November 21 additions
+
+Jesus Walks on Water follows all four pages of `mark 6-45-56.pdf`, with repeated export blocks consolidated and typographical errors repaired. The possible Old Testament connections of “passed by” and “It is I” are presented as suggestions, preserving the teacher’s degree of certainty. The practical challenge moves from familiar knowledge to a changed heart and life.
+
+Clean Hands, Dirty Hearts follows the finished lesson on pages 5–6 of `Mark 7_1-23 | Clean Hands, Dirty Hearts.pdf`. Most preliminary observations and commentary quotations on pages 1–4 are omitted. Its three teaching sections, Corban explanation, motives application, and Gospel emphasis on new birth and new creation are retained. Both lessons have KJV passages and verse-linked insights/applications. Original PDFs are not added to the public repository.

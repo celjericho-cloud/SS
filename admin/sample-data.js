@@ -4565,6 +4565,608 @@ window.STUDY = {
       ]
     },
     {
+      "id": "water",
+      "title": "Jesus Walks on Water",
+      "passage": "Mark 6:45-56",
+      "pages": "1–4",
+      "sourceTitle": "Mark 6:45–56 lesson",
+      "summary": "The disciples witness Jesus’ divine power, yet their hardened hearts keep them from grasping who He is.",
+      "context": "After Jesus feeds the multitude, He sends the disciples across the sea and dismisses the people. John 6:15 adds that the crowd wanted to take Him by force and make Him king. This lesson connects the disciples’ response on the sea with their failure to understand the miracle of the loaves.",
+      "refs": [
+        "John 6:15",
+        "Mark 4:35-41",
+        "Job 9:8",
+        "Job 38:16",
+        "Exodus 3:14",
+        "John 8:58",
+        "Hebrews 13:5"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "Obedience does not remove difficulty",
+          "verses": [
+            "Mark 6:45",
+            "Mark 6:46",
+            "Mark 6:47",
+            "Mark 6:48"
+          ],
+          "text": "The disciples struggle while following Jesus’ command to cross the sea. Though physically apart from them, Jesus sees their labor."
+        },
+        {
+          "kind": "application",
+          "title": "Pray and depend upon the Lord",
+          "verses": [
+            "Mark 6:46",
+            "Mark 6:47",
+            "Mark 6:48"
+          ],
+          "text": "Jesus makes time alone for prayer. We likewise need prayer, and can take comfort that our difficulties are known to the Lord."
+        },
+        {
+          "kind": "insight",
+          "title": "Jesus displays authority over the sea",
+          "verses": [
+            "Mark 6:48",
+            "Mark 6:49",
+            "Mark 6:50",
+            "Mark 6:51"
+          ],
+          "text": "Jesus walks on the sea, reassures the disciples, and enters the boat as the wind ceases. His action reveals His divine authority. The lesson treats the “passed by” and “I am” connections as possible additional allusions."
+        },
+        {
+          "kind": "insight",
+          "title": "The loaves should have helped them understand",
+          "verses": [
+            "Mark 6:51",
+            "Mark 6:52"
+          ],
+          "text": "Mark links their overwhelming astonishment with failure to understand the feeding miracle. They have seen Jesus’ power without fully grasping what it reveals about Him."
+        },
+        {
+          "kind": "application",
+          "title": "Respond to truth rather than merely recognizing it",
+          "verses": [
+            "Mark 6:51",
+            "Mark 6:52"
+          ],
+          "text": "Do familiar stories and memorized verses change your thinking, conduct, gratitude, and trust? Exposure to truth is not the same as a heart shaped by it."
+        },
+        {
+          "kind": "insight",
+          "title": "The people immediately recognize Jesus",
+          "verses": [
+            "Mark 6:53",
+            "Mark 6:54",
+            "Mark 6:55",
+            "Mark 6:56"
+          ],
+          "text": "Mark contrasts the disciples’ misunderstanding with the people’s immediate recognition of Jesus. They carry the sick to Him throughout the region."
+        }
+      ],
+      "scripture": [
+        "Mark 6:45",
+        "Mark 6:46",
+        "Mark 6:47",
+        "Mark 6:48",
+        "Mark 6:49",
+        "Mark 6:50",
+        "Mark 6:51",
+        "Mark 6:52",
+        "Mark 6:53",
+        "Mark 6:54",
+        "Mark 6:55",
+        "Mark 6:56"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "heading",
+          "text": "Opening: What has Jesus revealed about Himself?"
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples have returned from their mission. Jesus invited them to rest with Him, but the crowds left them without a private place."
+        },
+        {
+          "type": "bullet",
+          "text": "Moved with compassion, Jesus taught the multitude and fed them with five loaves and two fish. Now He sends the disciples ahead while He dismisses the people."
+        },
+        {
+          "type": "bullet",
+          "text": "Watch how Mark connects the disciples’ reaction to this new miracle with their failure to understand the feeding of the 5,000. The central issue is their response to the identity of Jesus."
+        },
+        {
+          "type": "question",
+          "text": "Read Mark 6:45–56. What does this passage reveal about Jesus, and what does it reveal about the disciples?"
+        },
+        {
+          "type": "heading",
+          "text": "1. The disciples’ struggle — Mark 6:45–48"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus directs the disciples to cross the sea while He sends the multitude away. John 6:15 explains that the people wanted to take Him by force and make Him king after the miraculous feeding."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus goes up the mountain alone to pray. Despite the busyness of His earthly ministry, the Son of God sets aside time for prayer."
+        },
+        {
+          "type": "application",
+          "text": "If Jesus set aside time alone to pray, how much more do we need to make time for prayer?"
+        },
+        {
+          "type": "bullet",
+          "text": "Evening comes, and the disciples are on the sea. By the fourth watch of the night—about 3–6 a.m. by Roman reckoning—they are struggling against a contrary wind."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus sees them “toiling in rowing.” In Mark 4:35–41, He was in the boat with them; here He is physically apart from them, yet fully aware of their trouble."
+        },
+        {
+          "type": "application",
+          "text": "Following Christ does not guarantee a difficulty-free life. The disciples encounter this struggle while obeying His command. Our difficulties are never hidden from our Lord; take comfort in His promise never to leave or forsake His people (Hebrews 13:5)."
+        },
+        {
+          "type": "heading",
+          "text": "2. Jesus reveals His divine identity — Mark 6:48–51"
+        },
+        {
+          "type": "heading",
+          "text": "He makes His presence known",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus not only sees their struggle; He makes His presence known by walking on the sea. What no ordinary human can do, Jesus does."
+        },
+        {
+          "type": "bullet",
+          "text": "Job 9:8 describes God as treading upon the waves of the sea; Job 38:16 also supplies Old Testament language about the depths of the sea. Jesus’ action displays authority over nature itself."
+        },
+        {
+          "type": "heading",
+          "text": "“He would have passed by them”",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "The lesson suggests a connection with Old Testament occasions when God “passed by” people to reveal Himself or His glory. On that reading, this is more than a rescue: Jesus is revealing His divine identity."
+        },
+        {
+          "type": "bullet",
+          "text": "Keep the distinction between the text’s explicit account and this proposed connection. Mark clearly describes Jesus walking on the sea, whatever significance we assign to the phrase “passed by.”"
+        },
+        {
+          "type": "heading",
+          "text": "“It is I; be not afraid”",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples think they see a spirit and cry out in fear. Imagine seeing the figure of a man walking across the water in the darkness before judging their fear too quickly."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus immediately reassures them: “Be of good cheer: it is I; be not afraid.” The Greek rendered “It is I” can be translated “I am.”"
+        },
+        {
+          "type": "bullet",
+          "text": "The lesson raises the possibility of a further connection with God’s self-identification in Exodus 3:14 and Jesus’ words in John 8:58. Present this as a possible significance rather than something Mark explicitly explains here."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus’ divine authority is clear even apart from those proposed connections: He walks on the sea, enters the boat, and the wind ceases. Unlike Mark 4, no explicit rebuke of the wind is recorded."
+        },
+        {
+          "type": "heading",
+          "text": "3. The disciples’ misunderstanding — Mark 6:51–56"
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples are amazed beyond measure. Mark does not present that astonishment as an unqualified commendation of their response."
+        },
+        {
+          "type": "bullet",
+          "text": "Verse 52 explains their reaction: they did not understand the miracle of the loaves, and their hearts were hardened."
+        },
+        {
+          "type": "bullet",
+          "text": "They have witnessed extraordinary miracles and even participated in Jesus’ ministry, yet they still have not fully grasped what His power reveals about His identity."
+        },
+        {
+          "type": "question",
+          "text": "What other miracles have the disciples already seen in the chapters leading up to this event?"
+        },
+        {
+          "type": "question",
+          "text": "What did they fail to understand about the feeding of the 5,000? If they had understood its significance, how might they have responded differently here?"
+        },
+        {
+          "type": "bullet",
+          "text": "Mark does not spell out every aspect of their misunderstanding. The lesson suggests that they saw the supernatural power but did not fully grasp that Jesus could do these things because He is God."
+        },
+        {
+          "type": "bullet",
+          "text": "The same Jesus who multiplied bread and fish can walk on water. Understanding the earlier miracle should have shaped how they responded to the next revelation of His power."
+        },
+        {
+          "type": "bullet",
+          "text": "Verse 54 contrasts their misunderstanding with the people’s immediate recognition of Jesus after He reaches the shore. The passage closes with people bringing the sick to Him throughout the region."
+        },
+        {
+          "type": "bullet",
+          "text": "Their hardened hearts show that the problem is more than a lack of information. They are spiritually insensitive to what has been revealed."
+        },
+        {
+          "type": "heading",
+          "text": "Application: Let familiar truth change your heart"
+        },
+        {
+          "type": "application",
+          "text": "You can be surrounded by Jesus and His Word—even see Him face to face—without responding appropriately. Familiar Bible stories and memorized verses can enter the mind without changing the heart."
+        },
+        {
+          "type": "heading",
+          "text": "Recognize the gap between knowing and responding",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "We may know God is always with us, yet live as though He is absent (Hebrews 13:5)."
+        },
+        {
+          "type": "bullet",
+          "text": "We may know Jesus as the sufficient Shepherd, yet continue seeking ultimate satisfaction in worldly things."
+        },
+        {
+          "type": "bullet",
+          "text": "We may know that God has forgiven us through Christ, yet remain unforgiving toward others."
+        },
+        {
+          "type": "bullet",
+          "text": "We may know that Jesus died for our sins, yet fail to respond to the cross with gratitude and worship."
+        },
+        {
+          "type": "question",
+          "text": "When did something you learned from God’s Word—in personal devotions or at church—last change your thinking, your conduct, or your trust in God?"
+        },
+        {
+          "type": "question",
+          "text": "As you continue hearing and studying Scripture, is it shaping how you think about Jesus and how you live?"
+        },
+        {
+          "type": "application",
+          "text": "Do not remain in the disciples’ position: constantly exposed to truth, yet failing to understand and respond. Let what God reveals about Jesus strengthen your faith and shape your life."
+        }
+      ],
+      "manuscript": [
+        "Opening: What has Jesus revealed about Himself?",
+        "The disciples have returned from their mission. Jesus invited them to rest with Him, but the crowds left them without a private place.",
+        "Moved with compassion, Jesus taught the multitude and fed them with five loaves and two fish. Now He sends the disciples ahead while He dismisses the people.",
+        "Watch how Mark connects the disciples’ reaction to this new miracle with their failure to understand the feeding of the 5,000. The central issue is their response to the identity of Jesus.",
+        "Read Mark 6:45–56. What does this passage reveal about Jesus, and what does it reveal about the disciples?",
+        "1. The disciples’ struggle — Mark 6:45–48",
+        "Jesus directs the disciples to cross the sea while He sends the multitude away. John 6:15 explains that the people wanted to take Him by force and make Him king after the miraculous feeding.",
+        "Jesus goes up the mountain alone to pray. Despite the busyness of His earthly ministry, the Son of God sets aside time for prayer.",
+        "If Jesus set aside time alone to pray, how much more do we need to make time for prayer?",
+        "Evening comes, and the disciples are on the sea. By the fourth watch of the night—about 3–6 a.m. by Roman reckoning—they are struggling against a contrary wind.",
+        "Jesus sees them “toiling in rowing.” In Mark 4:35–41, He was in the boat with them; here He is physically apart from them, yet fully aware of their trouble.",
+        "Following Christ does not guarantee a difficulty-free life. The disciples encounter this struggle while obeying His command. Our difficulties are never hidden from our Lord; take comfort in His promise never to leave or forsake His people (Hebrews 13:5).",
+        "2. Jesus reveals His divine identity — Mark 6:48–51",
+        "He makes His presence known",
+        "Jesus not only sees their struggle; He makes His presence known by walking on the sea. What no ordinary human can do, Jesus does.",
+        "Job 9:8 describes God as treading upon the waves of the sea; Job 38:16 also supplies Old Testament language about the depths of the sea. Jesus’ action displays authority over nature itself.",
+        "“He would have passed by them”",
+        "The lesson suggests a connection with Old Testament occasions when God “passed by” people to reveal Himself or His glory. On that reading, this is more than a rescue: Jesus is revealing His divine identity.",
+        "Keep the distinction between the text’s explicit account and this proposed connection. Mark clearly describes Jesus walking on the sea, whatever significance we assign to the phrase “passed by.”",
+        "“It is I; be not afraid”",
+        "The disciples think they see a spirit and cry out in fear. Imagine seeing the figure of a man walking across the water in the darkness before judging their fear too quickly.",
+        "Jesus immediately reassures them: “Be of good cheer: it is I; be not afraid.” The Greek rendered “It is I” can be translated “I am.”",
+        "The lesson raises the possibility of a further connection with God’s self-identification in Exodus 3:14 and Jesus’ words in John 8:58. Present this as a possible significance rather than something Mark explicitly explains here.",
+        "Jesus’ divine authority is clear even apart from those proposed connections: He walks on the sea, enters the boat, and the wind ceases. Unlike Mark 4, no explicit rebuke of the wind is recorded.",
+        "3. The disciples’ misunderstanding — Mark 6:51–56",
+        "The disciples are amazed beyond measure. Mark does not present that astonishment as an unqualified commendation of their response.",
+        "Verse 52 explains their reaction: they did not understand the miracle of the loaves, and their hearts were hardened.",
+        "They have witnessed extraordinary miracles and even participated in Jesus’ ministry, yet they still have not fully grasped what His power reveals about His identity.",
+        "What other miracles have the disciples already seen in the chapters leading up to this event?",
+        "What did they fail to understand about the feeding of the 5,000? If they had understood its significance, how might they have responded differently here?",
+        "Mark does not spell out every aspect of their misunderstanding. The lesson suggests that they saw the supernatural power but did not fully grasp that Jesus could do these things because He is God.",
+        "The same Jesus who multiplied bread and fish can walk on water. Understanding the earlier miracle should have shaped how they responded to the next revelation of His power.",
+        "Verse 54 contrasts their misunderstanding with the people’s immediate recognition of Jesus after He reaches the shore. The passage closes with people bringing the sick to Him throughout the region.",
+        "Their hardened hearts show that the problem is more than a lack of information. They are spiritually insensitive to what has been revealed.",
+        "Application: Let familiar truth change your heart",
+        "You can be surrounded by Jesus and His Word—even see Him face to face—without responding appropriately. Familiar Bible stories and memorized verses can enter the mind without changing the heart.",
+        "Recognize the gap between knowing and responding",
+        "We may know God is always with us, yet live as though He is absent (Hebrews 13:5).",
+        "We may know Jesus as the sufficient Shepherd, yet continue seeking ultimate satisfaction in worldly things.",
+        "We may know that God has forgiven us through Christ, yet remain unforgiving toward others.",
+        "We may know that Jesus died for our sins, yet fail to respond to the cross with gratitude and worship.",
+        "When did something you learned from God’s Word—in personal devotions or at church—last change your thinking, your conduct, or your trust in God?",
+        "As you continue hearing and studying Scripture, is it shaping how you think about Jesus and how you live?",
+        "Do not remain in the disciples’ position: constantly exposed to truth, yet failing to understand and respond. Let what God reveals about Jesus strengthen your faith and shape your life."
+      ]
+    },
+    {
+      "id": "clean-hearts",
+      "title": "Clean Hands, Dirty Hearts",
+      "passage": "Mark 7:1-23",
+      "pages": "5–6",
+      "sourceTitle": "Clean Hands, Dirty Hearts lesson",
+      "summary": "Outward religion cannot cleanse an inwardly sinful heart. We need the transformation that only God can give through Jesus Christ.",
+      "context": "Religious leaders from Jerusalem criticize Jesus’ disciples for eating without the ceremonial handwashing prescribed by the tradition of the elders. The finished lesson distinguishes ritual cleansing from hygiene, shows how Corban undermined the command to honor parents, and traces moral defilement to the human heart. This outline follows the finished teaching on pages 5–6; most preliminary observations and commentary research on pages 1–4 are omitted.",
+      "refs": [
+        "Isaiah 29:13",
+        "John 3:3-8",
+        "2 Corinthians 5:17"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "Tradition becomes the standard for judging others",
+          "verses": [
+            "Mark 7:1",
+            "Mark 7:2",
+            "Mark 7:3",
+            "Mark 7:4",
+            "Mark 7:5"
+          ],
+          "text": "The complaint concerns ceremonial handwashing under the tradition of the elders, rather than hygiene. Added requirements become a test of obedience."
+        },
+        {
+          "kind": "insight",
+          "title": "Outward honor can hide a distant heart",
+          "verses": [
+            "Mark 7:6",
+            "Mark 7:7",
+            "Mark 7:8",
+            "Mark 7:9"
+          ],
+          "text": "Jesus applies Isaiah 29:13 to people whose lips honor God while their hearts remain far from Him. Human traditions have displaced His commands."
+        },
+        {
+          "kind": "insight",
+          "title": "Corban makes tradition an excuse for disobedience",
+          "verses": [
+            "Mark 7:10",
+            "Mark 7:11",
+            "Mark 7:12",
+            "Mark 7:13"
+          ],
+          "text": "Declaring resources devoted to God is used to withhold help from parents. Religious practice undermines the command to honor father and mother."
+        },
+        {
+          "kind": "application",
+          "title": "Examine your motives as well as your conduct",
+          "verses": [
+            "Mark 7:6",
+            "Mark 7:7",
+            "Mark 7:8",
+            "Mark 7:9",
+            "Mark 7:10",
+            "Mark 7:11",
+            "Mark 7:12",
+            "Mark 7:13"
+          ],
+          "text": "Do not confuse rule-keeping with love for God. Outward obedience can conceal selfish or proud motives. Does what you do flow from a heart that loves Him?"
+        },
+        {
+          "kind": "insight",
+          "title": "Defilement comes from within",
+          "verses": [
+            "Mark 7:14",
+            "Mark 7:15",
+            "Mark 7:16",
+            "Mark 7:17",
+            "Mark 7:18",
+            "Mark 7:19",
+            "Mark 7:20",
+            "Mark 7:21",
+            "Mark 7:22",
+            "Mark 7:23"
+          ],
+          "text": "Jesus traces moral uncleanness to the heart. Evil thoughts, desires, and actions arise from within; ceremonial washing cannot cleanse their source."
+        },
+        {
+          "kind": "application",
+          "title": "Receive the inward transformation God gives",
+          "verses": [
+            "Mark 7:20",
+            "Mark 7:21",
+            "Mark 7:22",
+            "Mark 7:23"
+          ],
+          "text": "Human effort cannot make us spiritually new. The lesson draws on John 3:3–8 and 2 Corinthians 5:17: we need the Spirit’s work of new birth and the new creation found in Christ."
+        }
+      ],
+      "scripture": [
+        "Mark 7:1",
+        "Mark 7:2",
+        "Mark 7:3",
+        "Mark 7:4",
+        "Mark 7:5",
+        "Mark 7:6",
+        "Mark 7:7",
+        "Mark 7:8",
+        "Mark 7:9",
+        "Mark 7:10",
+        "Mark 7:11",
+        "Mark 7:12",
+        "Mark 7:13",
+        "Mark 7:14",
+        "Mark 7:15",
+        "Mark 7:16",
+        "Mark 7:17",
+        "Mark 7:18",
+        "Mark 7:19",
+        "Mark 7:20",
+        "Mark 7:21",
+        "Mark 7:22",
+        "Mark 7:23"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "heading",
+          "text": "Opening: Clean hands do not prove a clean heart"
+        },
+        {
+          "type": "bullet",
+          "text": "The Pharisees thought the many rules and regulations they followed gave them inner purity. Their devotion to man-made requirements blinded them to how far their hearts remained from God."
+        },
+        {
+          "type": "bullet",
+          "text": "The source of our moral defilement is our sinful heart. Ritual purity cannot solve that problem; we need a Savior."
+        },
+        {
+          "type": "question",
+          "text": "Read Mark 7:1–23. What do the religious leaders emphasize, and what does Jesus identify as the real source of defilement?"
+        },
+        {
+          "type": "heading",
+          "text": "1. The handwashing controversy reveals their priorities — Mark 7:1–5"
+        },
+        {
+          "type": "bullet",
+          "text": "The Pharisees and scribes criticize Jesus’ disciples for eating without washing their hands according to the tradition of the elders."
+        },
+        {
+          "type": "bullet",
+          "text": "Their concern is ritual cleansing rather than personal hygiene. Mark explains the traditional washing practices behind their complaint."
+        },
+        {
+          "type": "bullet",
+          "text": "These traditions add requirements beyond God’s written law. Rules intended to guard obedience have become a standard by which they judge others."
+        },
+        {
+          "type": "heading",
+          "text": "2. Jesus exposes their hypocrisy — Mark 7:6–13"
+        },
+        {
+          "type": "heading",
+          "text": "Honoring God with the lips while the heart is far away",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus quotes Isaiah 29:13: they honor God with their lips, but their hearts are far from Him."
+        },
+        {
+          "type": "bullet",
+          "text": "Their outward religious devotion does not reflect inward love for God. Carefully following religious practices does not, by itself, demonstrate a heart that loves Him."
+        },
+        {
+          "type": "bullet",
+          "text": "They elevate human traditions above God’s commands. The traditions do more than add rules; they create ways to avoid obedience."
+        },
+        {
+          "type": "heading",
+          "text": "Corban: a religious excuse for neglecting a command",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus illustrates the problem with Corban, a designation meaning that something is devoted to God."
+        },
+        {
+          "type": "bullet",
+          "text": "They allow people to declare resources devoted to God and then withhold that support from their parents."
+        },
+        {
+          "type": "bullet",
+          "text": "What appears to be religious devotion becomes an excuse for neglecting God’s command to honor father and mother."
+        },
+        {
+          "type": "bullet",
+          "text": "They carefully protect outward practices while neglecting the condition of their hearts."
+        },
+        {
+          "type": "application",
+          "text": "Do not confuse following rules with loving God. We can appear obedient while our motives remain selfish or proud. Examine both what you do and why you do it."
+        },
+        {
+          "type": "question",
+          "text": "Does your outward obedience flow from a heart that loves God?"
+        },
+        {
+          "type": "heading",
+          "text": "3. The heart of the issue is the heart — Mark 7:14–23"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus challenges their understanding of defilement. What enters a person from outside does not make that person morally unclean; defilement comes from within."
+        },
+        {
+          "type": "bullet",
+          "text": "He explains to the disciples that food enters the belly rather than the heart. The spiritual problem cannot be solved by washing the hands or regulating what enters the stomach."
+        },
+        {
+          "type": "bullet",
+          "text": "Evil thoughts, sinful desires, and wicked actions proceed from the human heart. Our deepest problem is inward, rather than merely outward."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus names sins such as adultery, fornication, murder, theft, covetousness, deceit, pride, and foolishness. These evils come from within and defile the person."
+        },
+        {
+          "type": "bullet",
+          "text": "Human rules may restrain behavior, but they cannot cleanse the heart. We need more than outward improvement: we need inward transformation."
+        },
+        {
+          "type": "application",
+          "text": "Jesus is the answer to our sinful hearts. We cannot make ourselves spiritually new through human effort. We must be born again through the work of the Spirit (John 3:3–8)."
+        },
+        {
+          "type": "application",
+          "text": "In Christ, we become a new creation (2 Corinthians 5:17). True obedience grows out of a heart made new by God."
+        },
+        {
+          "type": "heading",
+          "text": "Closing truth: We need the transformation only God can give"
+        },
+        {
+          "type": "bullet",
+          "text": "Outward religion cannot cleanse an inwardly sinful heart. The answer is the transformation God gives through Jesus Christ."
+        },
+        {
+          "type": "question",
+          "text": "Are you relying on outward religious practices, or on the Savior who can make your heart new?"
+        }
+      ],
+      "manuscript": [
+        "Opening: Clean hands do not prove a clean heart",
+        "The Pharisees thought the many rules and regulations they followed gave them inner purity. Their devotion to man-made requirements blinded them to how far their hearts remained from God.",
+        "The source of our moral defilement is our sinful heart. Ritual purity cannot solve that problem; we need a Savior.",
+        "Read Mark 7:1–23. What do the religious leaders emphasize, and what does Jesus identify as the real source of defilement?",
+        "1. The handwashing controversy reveals their priorities — Mark 7:1–5",
+        "The Pharisees and scribes criticize Jesus’ disciples for eating without washing their hands according to the tradition of the elders.",
+        "Their concern is ritual cleansing rather than personal hygiene. Mark explains the traditional washing practices behind their complaint.",
+        "These traditions add requirements beyond God’s written law. Rules intended to guard obedience have become a standard by which they judge others.",
+        "2. Jesus exposes their hypocrisy — Mark 7:6–13",
+        "Honoring God with the lips while the heart is far away",
+        "Jesus quotes Isaiah 29:13: they honor God with their lips, but their hearts are far from Him.",
+        "Their outward religious devotion does not reflect inward love for God. Carefully following religious practices does not, by itself, demonstrate a heart that loves Him.",
+        "They elevate human traditions above God’s commands. The traditions do more than add rules; they create ways to avoid obedience.",
+        "Corban: a religious excuse for neglecting a command",
+        "Jesus illustrates the problem with Corban, a designation meaning that something is devoted to God.",
+        "They allow people to declare resources devoted to God and then withhold that support from their parents.",
+        "What appears to be religious devotion becomes an excuse for neglecting God’s command to honor father and mother.",
+        "They carefully protect outward practices while neglecting the condition of their hearts.",
+        "Do not confuse following rules with loving God. We can appear obedient while our motives remain selfish or proud. Examine both what you do and why you do it.",
+        "Does your outward obedience flow from a heart that loves God?",
+        "3. The heart of the issue is the heart — Mark 7:14–23",
+        "Jesus challenges their understanding of defilement. What enters a person from outside does not make that person morally unclean; defilement comes from within.",
+        "He explains to the disciples that food enters the belly rather than the heart. The spiritual problem cannot be solved by washing the hands or regulating what enters the stomach.",
+        "Evil thoughts, sinful desires, and wicked actions proceed from the human heart. Our deepest problem is inward, rather than merely outward.",
+        "Jesus names sins such as adultery, fornication, murder, theft, covetousness, deceit, pride, and foolishness. These evils come from within and defile the person.",
+        "Human rules may restrain behavior, but they cannot cleanse the heart. We need more than outward improvement: we need inward transformation.",
+        "Jesus is the answer to our sinful hearts. We cannot make ourselves spiritually new through human effort. We must be born again through the work of the Spirit (John 3:3–8).",
+        "In Christ, we become a new creation (2 Corinthians 5:17). True obedience grows out of a heart made new by God.",
+        "Closing truth: We need the transformation only God can give",
+        "Outward religion cannot cleanse an inwardly sinful heart. The answer is the transformation God gives through Jesus Christ.",
+        "Are you relying on outward religious practices, or on the Savior who can make your heart new?"
+      ]
+    },
+    {
       "id": "rebellion",
       "title": "How God Deals with Rebellion",
       "passage": "Mark 12:1-12",
@@ -5402,6 +6004,55 @@ window.STUDY = {
     "Psalm 23:3": "He restoreth my soul: he leadeth me in the paths of righteousness for his name’s sake.",
     "Psalm 23:4": "Yea, though I walk through the valley of the shadow of death, I will fear no evil: for thou art with me; thy rod and thy staff they comfort me.",
     "Psalm 23:5": "Thou preparest a table before me in the presence of mine enemies: thou anointest my head with oil; my cup runneth over.",
-    "Psalm 23:6": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever."
+    "Psalm 23:6": "Surely goodness and mercy shall follow me all the days of my life: and I will dwell in the house of the LORD for ever.",
+    "Mark 6:45": "And straightway he constrained his disciples to get into the ship, and to go to the other side before unto Bethsaida, while he sent away the people.",
+    "Mark 6:46": "And when he had sent them away, he departed into a mountain to pray.",
+    "Mark 6:47": "And when even was come, the ship was in the midst of the sea, and he alone on the land.",
+    "Mark 6:48": "And he saw them toiling in rowing; for the wind was contrary unto them: and about the fourth watch of the night he cometh unto them, walking upon the sea, and would have passed by them.",
+    "Mark 6:49": "But when they saw him walking upon the sea, they supposed it had been a spirit, and cried out:",
+    "Mark 6:50": "For they all saw him, and were troubled. And immediately he talked with them, and saith unto them, Be of good cheer: it is I; be not afraid.",
+    "Mark 6:51": "And he went up unto them into the ship; and the wind ceased: and they were sore amazed in themselves beyond measure, and wondered.",
+    "Mark 6:52": "For they considered not the miracle of the loaves: for their heart was hardened.",
+    "Mark 6:53": "And when they had passed over, they came into the land of Gennesaret, and drew to the shore.",
+    "Mark 6:54": "And when they were come out of the ship, straightway they knew him,",
+    "Mark 6:55": "And ran through that whole region round about, and began to carry about in beds those that were sick, where they heard he was.",
+    "Mark 6:56": "And whithersoever he entered, into villages, or cities, or country, they laid the sick in the streets, and besought him that they might touch if it were but the border of his garment: and as many as touched him were made whole.",
+    "John 6:15": "When Jesus therefore perceived that they would come and take him by force, to make him a king, he departed again into a mountain himself alone.",
+    "Job 9:8": "Which alone spreadeth out the heavens, and treadeth upon the waves of the sea.",
+    "Job 38:16": "Hast thou entered into the springs of the sea? or hast thou walked in the search of the depth?",
+    "Exodus 3:14": "And God said unto Moses, I AM THAT I AM: and he said, Thus shalt thou say unto the children of Israel, I AM hath sent me unto you.",
+    "John 8:58": "Jesus said unto them, Verily, verily, I say unto you, Before Abraham was, I am.",
+    "Hebrews 13:5": "Let your conversation be without covetousness; and be content with such things as ye have: for he hath said, I will never leave thee, nor forsake thee.",
+    "Mark 7:1": "Then came together unto him the Pharisees, and certain of the scribes, which came from Jerusalem.",
+    "Mark 7:2": "And when they saw some of his disciples eat bread with defiled, that is to say, with unwashen, hands, they found fault.",
+    "Mark 7:3": "For the Pharisees, and all the Jews, except they wash their hands oft, eat not, holding the tradition of the elders.",
+    "Mark 7:4": "And when they come from the market, except they wash, they eat not. And many other things there be, which they have received to hold, as the washing of cups, and pots, brasen vessels, and of tables.",
+    "Mark 7:5": "Then the Pharisees and scribes asked him, Why walk not thy disciples according to the tradition of the elders, but eat bread with unwashen hands?",
+    "Mark 7:6": "He answered and said unto them, Well hath Esaias prophesied of you hypocrites, as it is written, This people honoureth me with their lips, but their heart is far from me.",
+    "Mark 7:7": "Howbeit in vain do they worship me, teaching for doctrines the commandments of men.",
+    "Mark 7:8": "For laying aside the commandment of God, ye hold the tradition of men, as the washing of pots and cups: and many other such like things ye do.",
+    "Mark 7:9": "And he said unto them, Full well ye reject the commandment of God, that ye may keep your own tradition.",
+    "Mark 7:10": "For Moses said, Honour thy father and thy mother; and, Whoso curseth father or mother, let him die the death:",
+    "Mark 7:11": "But ye say, If a man shall say to his father or mother, It is Corban, that is to say, a gift, by whatsoever thou mightest be profited by me; he shall be free .",
+    "Mark 7:12": "And ye suffer him no more to do ought for his father or his mother;",
+    "Mark 7:13": "Making the word of God of none effect through your tradition, which ye have delivered: and many such like things do ye.",
+    "Mark 7:14": "And when he had called all the people unto him , he said unto them, Hearken unto me every one of you , and understand:",
+    "Mark 7:15": "There is nothing from without a man, that entering into him can defile him: but the things which come out of him, those are they that defile the man.",
+    "Mark 7:16": "If any man have ears to hear, let him hear.",
+    "Mark 7:17": "And when he was entered into the house from the people, his disciples asked him concerning the parable.",
+    "Mark 7:18": "And he saith unto them, Are ye so without understanding also? Do ye not perceive, that whatsoever thing from without entereth into the man, it cannot defile him;",
+    "Mark 7:19": "Because it entereth not into his heart, but into the belly, and goeth out into the draught, purging all meats?",
+    "Mark 7:20": "And he said, That which cometh out of the man, that defileth the man.",
+    "Mark 7:21": "For from within, out of the heart of men, proceed evil thoughts, adulteries, fornications, murders,",
+    "Mark 7:22": "Thefts, covetousness, wickedness, deceit, lasciviousness, an evil eye, blasphemy, pride, foolishness:",
+    "Mark 7:23": "All these evil things come from within, and defile the man.",
+    "Isaiah 29:13": "Wherefore the Lord said, Forasmuch as this people draw near me with their mouth, and with their lips do honour me, but have removed their heart far from me, and their fear toward me is taught by the precept of men:",
+    "John 3:3": "Jesus answered and said unto him, Verily, verily, I say unto thee, Except a man be born again, he cannot see the kingdom of God.",
+    "John 3:4": "Nicodemus saith unto him, How can a man be born when he is old? can he enter the second time into his mother’s womb, and be born?",
+    "John 3:5": "Jesus answered, Verily, verily, I say unto thee, Except a man be born of water and of the Spirit, he cannot enter into the kingdom of God.",
+    "John 3:6": "That which is born of the flesh is flesh; and that which is born of the Spirit is spirit.",
+    "John 3:7": "Marvel not that I said unto thee, Ye must be born again.",
+    "John 3:8": "The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit.",
+    "2 Corinthians 5:17": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
   }
 };
