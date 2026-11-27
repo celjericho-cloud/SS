@@ -1,6 +1,6 @@
 # Completed lesson inventory
 
-The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and three subsequent lessons supplied separately. Source page ranges refer to each named PDF.
+The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and four subsequent lessons supplied separately. Source page ranges refer to the named PDFs.
 
 | # | Lesson | Scripture | Source | PDF pages | Connections |
 |---|---|---|---|---|---|
@@ -22,7 +22,8 @@ The study includes all 16 completed lessons from the original 69-page Book of Ma
 | 16 | Feeding of the 5,000 | Mark 6:30-44 | Mark 6:30–44 lesson | 1–7 | 9 |
 | 17 | Jesus Walks on Water | Mark 6:45-56 | Mark 6:45–56 lesson | 1–4 | 6 |
 | 18 | Clean Hands, Dirty Hearts | Mark 7:1-23 | Clean Hands, Dirty Hearts lesson | 5–6 | 6 |
-| 19 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
+| 19 | Do Ye Not Yet Understand? | Mark 8:1-21 | Approved lesson manuscript | — | 8 |
+| 20 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
 
 ## November 21 additions
 

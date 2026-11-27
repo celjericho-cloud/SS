@@ -5167,6 +5167,568 @@ window.STUDY = {
       ]
     },
     {
+      "id": "do-ye-not-yet-understand",
+      "title": "Do Ye Not Yet Understand?",
+      "passage": "Mark 8:1-21",
+      "sourceTitle": "Approved lesson manuscript",
+      "summary": "Jesus is patient with our spiritual immaturity, but He desires for us to grow in our knowledge of Him and our faith in Him.",
+      "context": "The feeding of the 4,000 provides the backdrop for the Pharisees’ demand for a sign, Jesus’ warning about leaven, and His questions to the disciples in the boat.",
+      "refs": [
+        "Luke 16:31",
+        "Mark 7:21-23",
+        "Mark 7:6",
+        "Mark 6:17-29",
+        "Hebrews 3:12-13",
+        "Mark 6:52",
+        "Isaiah 6:9-10",
+        "Jeremiah 5:21",
+        "Ezekiel 12:2",
+        "Philippians 1:6",
+        "2 Peter 3:18"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "Jesus takes the initiative to feed the multitude",
+          "verses": [
+            "Mark 8:1",
+            "Mark 8:2",
+            "Mark 8:3",
+            "Mark 8:4",
+            "Mark 8:5",
+            "Mark 8:6",
+            "Mark 8:7",
+            "Mark 8:8",
+            "Mark 8:9",
+            "Mark 8:10"
+          ],
+          "text": "Jesus had compassion on the multitude. This time, Jesus Himself took the initiative in addressing their need for food."
+        },
+        {
+          "kind": "insight",
+          "title": "The Pharisees demand a sign",
+          "verses": [
+            "Mark 8:11",
+            "Mark 8:12",
+            "Mark 8:13"
+          ],
+          "text": "The Pharisees approached Jesus not with a genuine desire to discover the truth, but with a heart of unbelief that sought to test and challenge His authority."
+        },
+        {
+          "kind": "application",
+          "title": "A heart of unbelief can reject truth",
+          "verses": [
+            "Mark 8:11",
+            "Mark 8:12",
+            "Mark 8:13"
+          ],
+          "text": "A heart of unbelief can reject truth even in the face of overwhelming evidence. In the case of the Pharisees, the problem was not a lack of evidence but the condition of their hearts. This goes back to what Jesus taught in Mark 7:21–23 concerning the wickedness that proceeds from within the heart of man."
+        },
+        {
+          "kind": "insight",
+          "title": "Jesus warns against the leaven of the Pharisees and Herod",
+          "verses": [
+            "Mark 8:14",
+            "Mark 8:15"
+          ],
+          "text": "Although their unbelief manifested itself differently, both demonstrated a heart that resisted spiritual truth despite being exposed to it."
+        },
+        {
+          "kind": "application",
+          "title": "Guard what influences your heart",
+          "verses": [
+            "Mark 8:14",
+            "Mark 8:15"
+          ],
+          "text": "Be extremely careful about what you allow to influence your heart. Something that begins so small can eventually affect your entire spiritual life if left unchecked."
+        },
+        {
+          "kind": "insight",
+          "title": "The disciples mistake the warning for a discussion about bread",
+          "verses": [
+            "Mark 8:14",
+            "Mark 8:15",
+            "Mark 8:16",
+            "Mark 8:17"
+          ],
+          "text": "Rather than recognizing the spiritual nature of Jesus' warning, they began discussing their lack of bread."
+        },
+        {
+          "kind": "insight",
+          "title": "The disciples remember both feedings",
+          "verses": [
+            "Mark 8:18",
+            "Mark 8:19",
+            "Mark 8:20",
+            "Mark 8:21"
+          ],
+          "text": "It was not that they had forgotten what happened. When Jesus questioned them in verses 19–20, they accurately remembered how many baskets were left over on both occasions."
+        },
+        {
+          "kind": "application",
+          "title": "Let God’s past faithfulness strengthen your present faith",
+          "verses": [
+            "Mark 8:17",
+            "Mark 8:18",
+            "Mark 8:19",
+            "Mark 8:20",
+            "Mark 8:21"
+          ],
+          "text": "Our past experiences of God's faithfulness should strengthen our present faith in Him. Do not allow spiritual things to become so familiar that your heart becomes calloused to them."
+        }
+      ],
+      "scripture": [
+        "Mark 8:1",
+        "Mark 8:2",
+        "Mark 8:3",
+        "Mark 8:4",
+        "Mark 8:5",
+        "Mark 8:6",
+        "Mark 8:7",
+        "Mark 8:8",
+        "Mark 8:9",
+        "Mark 8:10",
+        "Mark 8:11",
+        "Mark 8:12",
+        "Mark 8:13",
+        "Mark 8:14",
+        "Mark 8:15",
+        "Mark 8:16",
+        "Mark 8:17",
+        "Mark 8:18",
+        "Mark 8:19",
+        "Mark 8:20",
+        "Mark 8:21"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "heading",
+          "text": "1. Jesus Performs Another Amazing Miracle (vv. 1–10)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The feeding of the 4,000 provides the backdrop for the rest of the passage."
+        },
+        {
+          "type": "bullet",
+          "text": "This feeding likely took place in predominantly Gentile territory, in contrast to the feeding of the 5,000 in a predominantly Jewish region. Once again, the multitude was in a wilderness area."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus had compassion on the multitude. This time, Jesus Himself took the initiative in addressing their need for food."
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples questioned how the multitude could possibly be fed."
+        },
+        {
+          "type": "question",
+          "text": "How could the disciples question this after witnessing the feeding of the 5,000 just a few chapters earlier?"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus once again miraculously multiplied the food."
+        },
+        {
+          "type": "bullet",
+          "text": "The result was the same: everyone ate until they were satisfied, and there was an abundance left over."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus had once again demonstrated His compassion, power, and sufficiency. However, as we will see, witnessing a miracle does not necessarily mean that a person understands its significance."
+        },
+        {
+          "type": "heading",
+          "text": "2. Unbelief Is Confronted (vv. 11–13)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The Pharisees demonstrate unbelief in the face of divine revelation."
+        },
+        {
+          "type": "bullet",
+          "text": "The Pharisees approached Jesus not with a genuine desire to discover the truth, but with a heart of unbelief that sought to test and challenge His authority."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus sighed deeply in His spirit. Spiritual blindness and unbelief grieved Him."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus refused to give them the sign they demanded. Rather than continuing to argue with them, He departed."
+        },
+        {
+          "type": "question",
+          "text": "Why didn't Jesus simply perform another miracle in front of them if all they needed was a sign to believe in Him?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Their problem was not insufficient evidence but an unwillingness to respond to the evidence they had already received."
+        },
+        {
+          "type": "paragraph",
+          "text": "Luke 16:31"
+        },
+        {
+          "type": "paragraph",
+          "text": "And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead."
+        },
+        {
+          "type": "application",
+          "text": "A heart of unbelief can reject truth even in the face of overwhelming evidence. In the case of the Pharisees, the problem was not a lack of evidence but the condition of their hearts. This goes back to what Jesus taught in Mark 7:21–23 concerning the wickedness that proceeds from within the heart of man."
+        },
+        {
+          "type": "heading",
+          "text": "3. A Warning Is Given Against Unbelief (vv. 14–15)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus warns His own disciples against the leaven of the Pharisees and Herod."
+        },
+        {
+          "type": "paragraph",
+          "text": "Leaven: A fermenting agent used in making bread. A small amount of leaven introduced into a large batch of dough gradually permeates the entire lump, causing it to rise."
+        },
+        {
+          "type": "question",
+          "text": "What do you think Jesus meant by the leaven of the Pharisees and the leaven of Herod?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Consider what we have already learned about these individuals throughout the Gospel of Mark."
+        },
+        {
+          "type": "bullet",
+          "text": "The Pharisees: They maintained an outward appearance of religion while their hearts were far from God. They rejected Jesus despite the evidence before them (Mark 7:6; 8:11–13)."
+        },
+        {
+          "type": "bullet",
+          "text": "Herod: He recognized that John the Baptist was a just and holy man and heard him gladly, yet he was unwilling to submit to the truth John preached (Mark 6:17–29)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Although their unbelief manifested itself differently, both demonstrated a heart that resisted spiritual truth despite being exposed to it."
+        },
+        {
+          "type": "paragraph",
+          "text": "This appears to be the underlying danger Jesus was warning His disciples against."
+        },
+        {
+          "type": "application",
+          "text": "Be extremely careful about what you allow to influence your heart. Something that begins so small can eventually affect your entire spiritual life if left unchecked."
+        },
+        {
+          "type": "paragraph",
+          "text": "In particular, guard against the beginnings of unbelief and resistance to God's truth. Do not assume that because you are a follower of Jesus, you are immune to developing a hardened heart."
+        },
+        {
+          "type": "paragraph",
+          "text": "Hebrews 3:12–13"
+        },
+        {
+          "type": "paragraph",
+          "text": "Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God."
+        },
+        {
+          "type": "paragraph",
+          "text": "But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin."
+        },
+        {
+          "type": "heading",
+          "text": "4. Jesus Encounters Spiritual Hardness in His Own Disciples (vv. 16–21)"
+        },
+        {
+          "type": "paragraph",
+          "text": "This is the crux of the passage. Immediately after Jesus warns His disciples against the leaven of the Pharisees and Herod, they begin to exhibit some of the very characteristics against which He had warned them."
+        },
+        {
+          "type": "heading",
+          "text": "A. They misunderstood the teaching of Jesus.",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples had forgotten to bring bread and had only one loaf with them in the boat."
+        },
+        {
+          "type": "bullet",
+          "text": "Rather than recognizing the spiritual nature of Jesus' warning, they began discussing their lack of bread."
+        },
+        {
+          "type": "bullet",
+          "text": "They were so focused on their physical circumstances that they missed the spiritual truth Jesus was trying to communicate."
+        },
+        {
+          "type": "paragraph",
+          "text": "Side note: Did none of them think to bring any of the leftovers from the feeding of the 4,000?"
+        },
+        {
+          "type": "heading",
+          "text": "B. They failed to exercise faith in Jesus.",
+          "level": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Why were the disciples concerned about having no bread in the first place when they were in the boat with the very One who had miraculously multiplied bread on two separate occasions?"
+        },
+        {
+          "type": "paragraph",
+          "text": "It was not that they had forgotten what happened. When Jesus questioned them in verses 19–20, they accurately remembered how many baskets were left over on both occasions."
+        },
+        {
+          "type": "paragraph",
+          "text": "Their past experiences with Jesus did not carry over into their present faith in Him."
+        },
+        {
+          "type": "paragraph",
+          "text": "They remembered the miracles but failed to grasp their significance. They had witnessed what Jesus could do, but they had not fully understood what His works revealed about who He was."
+        },
+        {
+          "type": "heading",
+          "text": "C. They had not grown in their spiritual understanding as they should have.",
+          "level": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus rebuked His disciples for their hardness of heart."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mark 8:17–18"
+        },
+        {
+          "type": "paragraph",
+          "text": "And when Jesus knew it, he saith unto them, Why reason ye, because ye have no bread? perceive ye not yet, neither understand? have ye your heart yet hardened?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Having eyes, see ye not? and having ears, hear ye not? and do ye not remember?"
+        },
+        {
+          "type": "paragraph",
+          "text": "This was not the first time the disciples had demonstrated hardness of heart."
+        },
+        {
+          "type": "paragraph",
+          "text": "Mark 6:52"
+        },
+        {
+          "type": "paragraph",
+          "text": "For they considered not the miracle of the loaves: for their heart was hardened."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus' words also echo several Old Testament passages describing spiritual blindness and insensitivity:"
+        },
+        {
+          "type": "bullet",
+          "text": "Isaiah 6:9–10"
+        },
+        {
+          "type": "bullet",
+          "text": "Jeremiah 5:21"
+        },
+        {
+          "type": "bullet",
+          "text": "Ezekiel 12:2"
+        },
+        {
+          "type": "paragraph",
+          "text": "Although the disciples were not willfully opposing Jesus in the same manner as the Pharisees, they were exhibiting some of the same symptoms of spiritual blindness."
+        },
+        {
+          "type": "paragraph",
+          "text": "After all they had witnessed and all they had been taught, Jesus expected them to have grown in their understanding of Him."
+        },
+        {
+          "type": "application",
+          "text": "Our past experiences of God's faithfulness should strengthen our present faith in Him. Do not allow spiritual things to become so familiar that your heart becomes calloused to them."
+        },
+        {
+          "type": "paragraph",
+          "text": "It is possible to accumulate spiritual knowledge without experiencing spiritual growth."
+        },
+        {
+          "type": "heading",
+          "text": "Conclusion"
+        },
+        {
+          "type": "paragraph",
+          "text": "It is so easy to point our fingers at these disciples and be dumbfounded as to how they could completely misunderstand Jesus so many times. Yet I have found myself in their shoes so often."
+        },
+        {
+          "type": "paragraph",
+          "text": "There have been times when I have found myself worrying and doubting God's goodness in a situation that He has helped me through before. I find myself in the same position as the disciples. Despite all that God has taught me and all that He has done for me, I still struggle to exercise faith in Him."
+        },
+        {
+          "type": "paragraph",
+          "text": "I can almost hear the words of Jesus when I catch myself:"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Perceive ye not yet, neither understand?”"
+        },
+        {
+          "type": "paragraph",
+          "text": "What particularly sticks out to me in this passage is the contrast between Jesus' response to the Pharisees and His response to His disciples."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus refused to entertain the demands of those who approached Him with a heart of willful unbelief, seeking to challenge Him rather than genuinely seeking the truth."
+        },
+        {
+          "type": "paragraph",
+          "text": "However, He demonstrated amazing longsuffering toward His disciples."
+        },
+        {
+          "type": "paragraph",
+          "text": "Throughout these eight chapters, the disciples have frequently misunderstood Jesus and failed to comprehend what He was revealing about Himself. Yet Jesus did not simply leave them."
+        },
+        {
+          "type": "paragraph",
+          "text": "He continued to teach them, correct them, and patiently work with them."
+        },
+        {
+          "type": "paragraph",
+          "text": "Notice the word yet in verse 17. Jesus expected them to have grown by this point, but their present spiritual immaturity was not the end of their spiritual development."
+        },
+        {
+          "type": "paragraph",
+          "text": "Thank God that He does not excuse my spiritual immaturity, but neither does He abandon me because of it. He is patient toward me and desires to see me grow."
+        },
+        {
+          "type": "paragraph",
+          "text": "Philippians 1:6"
+        },
+        {
+          "type": "paragraph",
+          "text": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:"
+        },
+        {
+          "type": "paragraph",
+          "text": "2 Peter 3:18"
+        },
+        {
+          "type": "paragraph",
+          "text": "But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus is patient with our spiritual immaturity, but He does not desire for us to remain spiritually immature."
+        },
+        {
+          "type": "paragraph",
+          "text": "May His patience encourage us to grow rather than become an excuse for us to remain unchanged."
+        },
+        {
+          "type": "paragraph",
+          "text": "Closing Questions:"
+        },
+        {
+          "type": "bullet",
+          "text": "Am I allowing unbelief to gradually harden my heart?"
+        },
+        {
+          "type": "bullet",
+          "text": "Have I become so familiar with spiritual truth that I no longer respond to it?"
+        },
+        {
+          "type": "bullet",
+          "text": "Has God's past faithfulness strengthened my present faith?"
+        },
+        {
+          "type": "bullet",
+          "text": "Am I growing in my knowledge and understanding of Jesus Christ?"
+        }
+      ],
+      "manuscript": [
+        "1. Jesus Performs Another Amazing Miracle (vv. 1–10)",
+        "The feeding of the 4,000 provides the backdrop for the rest of the passage.",
+        "This feeding likely took place in predominantly Gentile territory, in contrast to the feeding of the 5,000 in a predominantly Jewish region. Once again, the multitude was in a wilderness area.",
+        "Jesus had compassion on the multitude. This time, Jesus Himself took the initiative in addressing their need for food.",
+        "The disciples questioned how the multitude could possibly be fed.",
+        "How could the disciples question this after witnessing the feeding of the 5,000 just a few chapters earlier?",
+        "Jesus once again miraculously multiplied the food.",
+        "The result was the same: everyone ate until they were satisfied, and there was an abundance left over.",
+        "Jesus had once again demonstrated His compassion, power, and sufficiency. However, as we will see, witnessing a miracle does not necessarily mean that a person understands its significance.",
+        "2. Unbelief Is Confronted (vv. 11–13)",
+        "The Pharisees demonstrate unbelief in the face of divine revelation.",
+        "The Pharisees approached Jesus not with a genuine desire to discover the truth, but with a heart of unbelief that sought to test and challenge His authority.",
+        "Jesus sighed deeply in His spirit. Spiritual blindness and unbelief grieved Him.",
+        "Jesus refused to give them the sign they demanded. Rather than continuing to argue with them, He departed.",
+        "Why didn't Jesus simply perform another miracle in front of them if all they needed was a sign to believe in Him?",
+        "Their problem was not insufficient evidence but an unwillingness to respond to the evidence they had already received.",
+        "Luke 16:31",
+        "And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead.",
+        "A heart of unbelief can reject truth even in the face of overwhelming evidence. In the case of the Pharisees, the problem was not a lack of evidence but the condition of their hearts. This goes back to what Jesus taught in Mark 7:21–23 concerning the wickedness that proceeds from within the heart of man.",
+        "3. A Warning Is Given Against Unbelief (vv. 14–15)",
+        "Jesus warns His own disciples against the leaven of the Pharisees and Herod.",
+        "Leaven: A fermenting agent used in making bread. A small amount of leaven introduced into a large batch of dough gradually permeates the entire lump, causing it to rise.",
+        "What do you think Jesus meant by the leaven of the Pharisees and the leaven of Herod?",
+        "Consider what we have already learned about these individuals throughout the Gospel of Mark.",
+        "The Pharisees: They maintained an outward appearance of religion while their hearts were far from God. They rejected Jesus despite the evidence before them (Mark 7:6; 8:11–13).",
+        "Herod: He recognized that John the Baptist was a just and holy man and heard him gladly, yet he was unwilling to submit to the truth John preached (Mark 6:17–29).",
+        "Although their unbelief manifested itself differently, both demonstrated a heart that resisted spiritual truth despite being exposed to it.",
+        "This appears to be the underlying danger Jesus was warning His disciples against.",
+        "Be extremely careful about what you allow to influence your heart. Something that begins so small can eventually affect your entire spiritual life if left unchecked.",
+        "In particular, guard against the beginnings of unbelief and resistance to God's truth. Do not assume that because you are a follower of Jesus, you are immune to developing a hardened heart.",
+        "Hebrews 3:12–13",
+        "Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God.",
+        "But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.",
+        "4. Jesus Encounters Spiritual Hardness in His Own Disciples (vv. 16–21)",
+        "This is the crux of the passage. Immediately after Jesus warns His disciples against the leaven of the Pharisees and Herod, they begin to exhibit some of the very characteristics against which He had warned them.",
+        "A. They misunderstood the teaching of Jesus.",
+        "The disciples had forgotten to bring bread and had only one loaf with them in the boat.",
+        "Rather than recognizing the spiritual nature of Jesus' warning, they began discussing their lack of bread.",
+        "They were so focused on their physical circumstances that they missed the spiritual truth Jesus was trying to communicate.",
+        "Side note: Did none of them think to bring any of the leftovers from the feeding of the 4,000?",
+        "B. They failed to exercise faith in Jesus.",
+        "Why were the disciples concerned about having no bread in the first place when they were in the boat with the very One who had miraculously multiplied bread on two separate occasions?",
+        "It was not that they had forgotten what happened. When Jesus questioned them in verses 19–20, they accurately remembered how many baskets were left over on both occasions.",
+        "Their past experiences with Jesus did not carry over into their present faith in Him.",
+        "They remembered the miracles but failed to grasp their significance. They had witnessed what Jesus could do, but they had not fully understood what His works revealed about who He was.",
+        "C. They had not grown in their spiritual understanding as they should have.",
+        "Jesus rebuked His disciples for their hardness of heart.",
+        "Mark 8:17–18",
+        "And when Jesus knew it, he saith unto them, Why reason ye, because ye have no bread? perceive ye not yet, neither understand? have ye your heart yet hardened?",
+        "Having eyes, see ye not? and having ears, hear ye not? and do ye not remember?",
+        "This was not the first time the disciples had demonstrated hardness of heart.",
+        "Mark 6:52",
+        "For they considered not the miracle of the loaves: for their heart was hardened.",
+        "Jesus' words also echo several Old Testament passages describing spiritual blindness and insensitivity:",
+        "Isaiah 6:9–10",
+        "Jeremiah 5:21",
+        "Ezekiel 12:2",
+        "Although the disciples were not willfully opposing Jesus in the same manner as the Pharisees, they were exhibiting some of the same symptoms of spiritual blindness.",
+        "After all they had witnessed and all they had been taught, Jesus expected them to have grown in their understanding of Him.",
+        "Our past experiences of God's faithfulness should strengthen our present faith in Him. Do not allow spiritual things to become so familiar that your heart becomes calloused to them.",
+        "It is possible to accumulate spiritual knowledge without experiencing spiritual growth.",
+        "Conclusion",
+        "It is so easy to point our fingers at these disciples and be dumbfounded as to how they could completely misunderstand Jesus so many times. Yet I have found myself in their shoes so often.",
+        "There have been times when I have found myself worrying and doubting God's goodness in a situation that He has helped me through before. I find myself in the same position as the disciples. Despite all that God has taught me and all that He has done for me, I still struggle to exercise faith in Him.",
+        "I can almost hear the words of Jesus when I catch myself:",
+        "“Perceive ye not yet, neither understand?”",
+        "What particularly sticks out to me in this passage is the contrast between Jesus' response to the Pharisees and His response to His disciples.",
+        "Jesus refused to entertain the demands of those who approached Him with a heart of willful unbelief, seeking to challenge Him rather than genuinely seeking the truth.",
+        "However, He demonstrated amazing longsuffering toward His disciples.",
+        "Throughout these eight chapters, the disciples have frequently misunderstood Jesus and failed to comprehend what He was revealing about Himself. Yet Jesus did not simply leave them.",
+        "He continued to teach them, correct them, and patiently work with them.",
+        "Notice the word yet in verse 17. Jesus expected them to have grown by this point, but their present spiritual immaturity was not the end of their spiritual development.",
+        "Thank God that He does not excuse my spiritual immaturity, but neither does He abandon me because of it. He is patient toward me and desires to see me grow.",
+        "Philippians 1:6",
+        "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:",
+        "2 Peter 3:18",
+        "But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.",
+        "Jesus is patient with our spiritual immaturity, but He does not desire for us to remain spiritually immature.",
+        "May His patience encourage us to grow rather than become an excuse for us to remain unchanged.",
+        "Closing Questions:",
+        "Am I allowing unbelief to gradually harden my heart?",
+        "Have I become so familiar with spiritual truth that I no longer respond to it?",
+        "Has God's past faithfulness strengthened my present faith?",
+        "Am I growing in my knowledge and understanding of Jesus Christ?"
+      ]
+    },
+    {
       "id": "rebellion",
       "title": "How God Deals with Rebellion",
       "passage": "Mark 12:1-12",
@@ -6053,6 +6615,34 @@ window.STUDY = {
     "John 3:6": "That which is born of the flesh is flesh; and that which is born of the Spirit is spirit.",
     "John 3:7": "Marvel not that I said unto thee, Ye must be born again.",
     "John 3:8": "The wind bloweth where it listeth, and thou hearest the sound thereof, but canst not tell whence it cometh, and whither it goeth: so is every one that is born of the Spirit.",
-    "2 Corinthians 5:17": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new."
+    "2 Corinthians 5:17": "Therefore if any man be in Christ, he is a new creature: old things are passed away; behold, all things are become new.",
+    "Mark 8:1": "In those days the multitude being very great, and having nothing to eat, Jesus called his disciples unto him, and saith unto them,",
+    "Mark 8:2": "I have compassion on the multitude, because they have now been with me three days, and have nothing to eat:",
+    "Mark 8:3": "And if I send them away fasting to their own houses, they will faint by the way: for divers of them came from far.",
+    "Mark 8:4": "And his disciples answered him, From whence can a man satisfy these men with bread here in the wilderness?",
+    "Mark 8:5": "And he asked them, How many loaves have ye? And they said, Seven.",
+    "Mark 8:6": "And he commanded the people to sit down on the ground: and he took the seven loaves, and gave thanks, and brake, and gave to his disciples to set before them; and they did set them before the people.",
+    "Mark 8:7": "And they had a few small fishes: and he blessed, and commanded to set them also before them.",
+    "Mark 8:8": "So they did eat, and were filled: and they took up of the broken meat that was left seven baskets.",
+    "Mark 8:9": "And they that had eaten were about four thousand: and he sent them away.",
+    "Mark 8:10": "And straightway he entered into a ship with his disciples, and came into the parts of Dalmanutha.",
+    "Mark 8:11": "And the Pharisees came forth, and began to question with him, seeking of him a sign from heaven, tempting him.",
+    "Mark 8:12": "And he sighed deeply in his spirit, and saith, Why doth this generation seek after a sign? verily I say unto you, There shall no sign be given unto this generation.",
+    "Mark 8:13": "And he left them, and entering into the ship again departed to the other side.",
+    "Mark 8:14": "Now the disciples had forgotten to take bread, neither had they in the ship with them more than one loaf.",
+    "Mark 8:15": "And he charged them, saying, Take heed, beware of the leaven of the Pharisees, and of the leaven of Herod.",
+    "Mark 8:16": "And they reasoned among themselves, saying, It is because we have no bread.",
+    "Mark 8:17": "And when Jesus knew it, he saith unto them, Why reason ye, because ye have no bread? perceive ye not yet, neither understand? have ye your heart yet hardened?",
+    "Mark 8:18": "Having eyes, see ye not? and having ears, hear ye not? and do ye not remember?",
+    "Mark 8:19": "When I brake the five loaves among five thousand, how many baskets full of fragments took ye up? They say unto him, Twelve.",
+    "Mark 8:20": "And when the seven among four thousand, how many baskets full of fragments took ye up? And they said, Seven.",
+    "Mark 8:21": "And he said unto them, How is it that ye do not understand?",
+    "Luke 16:31": "And he said unto him, If they hear not Moses and the prophets, neither will they be persuaded, though one rose from the dead.",
+    "Hebrews 3:12": "Take heed, brethren, lest there be in any of you an evil heart of unbelief, in departing from the living God.",
+    "Hebrews 3:13": "But exhort one another daily, while it is called To day; lest any of you be hardened through the deceitfulness of sin.",
+    "Philippians 1:6": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:",
+    "2 Peter 3:18": "But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.",
+    "Jeremiah 5:21": "Hear now this, O foolish people, and without understanding; which have eyes, and see not; which have ears, and hear not:",
+    "Ezekiel 12:2": "Son of man, thou dwellest in the midst of a rebellious house, which have eyes to see, and see not; they have ears to hear, and hear not: for they are a rebellious house."
   }
 };

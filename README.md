@@ -1,6 +1,6 @@
 # The Gospel of Mark
 
-A teacher-first static Sunday school resource with approximately 10,000 words of expanded finished teaching material: **19 lessons, 123 verse-linked teaching insights and applications**, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
+A teacher-first static Sunday school resource with approximately 10,000 words of expanded finished teaching material: **20 lessons, 131 verse-linked teaching insights and applications**, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
 
 ## Publish on GitHub Pages
 
@@ -46,13 +46,13 @@ The overview uses selected Scriptures, including Acts and 2 Timothy, rather than
 - `app.js`: library search, navigation, selection, verse linking, theme, printing.
 - `data.js`: all lesson content and Scripture text. It assigns a plain object to `window.STUDY` so local-file use works without fetching JSON.
 
-Each lesson has explicit `teachingBlocks` with `type` (`heading`, `paragraph`, `bullet`, `question`, or `application`) and `text`. Subheadings also have `level: 4`; main teaching sections render at level 3. A parallel `manuscript` array provides plain text for search. Each lesson also has `id`, `title`, `passage`, `pages`, `summary`, `context`, `refs`, `scripture`, and `points`. Each point has `kind` (`insight` or `application`), `title`, `text`, and an explicit list of verse keys in `verses`. Verse keys use names such as `Mark 4:39`. Keep IDs stable so shared links continue to work. Add every referenced verse's exact KJV text to `STUDY.verses`; every point's verse keys must also appear in that lesson's `scripture` array. Cross-references support a single chapter and optional verse range, e.g. `Psalm 107:23-30`.
+Each lesson has explicit `teachingBlocks` with `type` (`heading`, `paragraph`, `bullet`, `question`, or `application`) and `text`. Subheadings also have `level: 4`; main teaching sections render at level 3. A parallel `manuscript` array provides plain text for search. Each lesson also has `id`, `title`, `passage`, `pages`, `summary`, `context`, `refs`, `scripture`, and `points`. Use `sourceTitle` for a named source and omit `pages` for an unpaginated manuscript. Each point has `kind` (`insight` or `application`), `title`, `text`, and an explicit list of verse keys in `verses`. Verse keys use names such as `Mark 4:39`. Keep IDs stable so shared links continue to work. Add every referenced verse's exact KJV text to `STUDY.verses`; every point's verse keys must also appear in that lesson's `scripture` array. Cross-references support a single chapter and optional verse range, e.g. `Psalm 107:23-30`.
 
 Lesson numbering and totals update automatically. Add chapter-filter options in `index.html` when extending the study into new chapters. Review the related Scripture before adding a teaching connection; do not infer new theology from the existing data.
 
 ## Scripture attribution
 
-KJV text is bundled from [thiagobodruk/bible, `json/en_kjv.json`](https://github.com/thiagobodruk/bible/blob/master/json/en_kjv.json), retrieved October 30, 2026. Dataset brace-delimited explanatory notes are removed; the verse wording remains. The website contains only the verses used in this study and its cross-references, not the entire Bible. See `THIRD_PARTY_NOTICES.md` for attribution. The teaching material remains the property of its original author; no license for that teaching is implied.
+The original bundled KJV text is from [thiagobodruk/bible, `json/en_kjv.json`](https://github.com/thiagobodruk/bible/blob/master/json/en_kjv.json), retrieved October 30, 2026. Dataset brace-delimited explanatory notes are removed; the verse wording remains. The website contains only the verses used in this study and its cross-references, not the entire Bible. See `THIRD_PARTY_NOTICES.md` for attribution. The teaching material remains the property of its original author; no license for that teaching is implied.
 
 ## Verification
 
@@ -77,3 +77,7 @@ Added from the seven-page `Mark 6-30-44.pdf` on November 2, 2026. Its complete t
 ## November 21, 2026 lessons
 
 Added **Jesus Walks on Water (Mark 6:45–56)** and **Clean Hands, Dirty Hearts (Mark 7:1–23)** in passage order after the feeding lesson. Both follow the established teacher-first format with explicit headings, supporting bullets, discussion prompts, applications, KJV Scripture, and six verse connections each. Mark 7 follows the finished lesson rather than the preliminary research. The Mark 7 chapter filter is included. Existing lessons are preserved from the repository version.
+
+## Mark 8:1–21 lesson
+
+Added **Do Ye Not Yet Understand?** from the approved lesson manuscript, with the full teaching outline, personal conclusion, KJV Scripture, and 8 verse connections. The [Mark 8 KJV passage](https://www.biblegateway.com/passage/?search=Mark+8&version=KJV) and newly bundled cross-references were checked against Bible Gateway. The Mark 8 chapter filter is included.
