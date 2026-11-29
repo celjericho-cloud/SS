@@ -1,6 +1,6 @@
 # Completed lesson inventory
 
-The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and four subsequent lessons supplied separately. Source page ranges refer to the named PDFs.
+The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and five subsequent lessons supplied separately. Source page ranges refer to the named PDFs.
 
 | # | Lesson | Scripture | Source | PDF pages | Connections |
 |---|---|---|---|---|---|
@@ -22,11 +22,16 @@ The study includes all 16 completed lessons from the original 69-page Book of Ma
 | 16 | Feeding of the 5,000 | Mark 6:30-44 | Mark 6:30–44 lesson | 1–7 | 9 |
 | 17 | Jesus Walks on Water | Mark 6:45-56 | Mark 6:45–56 lesson | 1–4 | 6 |
 | 18 | Clean Hands, Dirty Hearts | Mark 7:1-23 | Clean Hands, Dirty Hearts lesson | 5–6 | 6 |
-| 19 | Do Ye Not Yet Understand? | Mark 8:1-21 | Approved lesson manuscript | — | 8 |
-| 20 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
+| 19 | He Hath Done All Things Well | Mark 7:24-37 | The Dogs and the Deaf lesson manuscript | — | 7 |
+| 20 | Do Ye Not Yet Understand? | Mark 8:1-21 | Approved lesson manuscript | — | 8 |
+| 21 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
 
 ## November 21 additions
 
 Jesus Walks on Water follows all four pages of `mark 6-45-56.pdf`, with repeated export blocks consolidated and typographical errors repaired. The possible Old Testament connections of “passed by” and “It is I” are presented as suggestions, preserving the teacher’s degree of certainty. The practical challenge moves from familiar knowledge to a changed heart and life.
 
 Clean Hands, Dirty Hearts follows the finished lesson on pages 5–6 of `Mark 7_1-23 | Clean Hands, Dirty Hearts.pdf`. Most preliminary observations and commentary quotations on pages 1–4 are omitted. Its three teaching sections, Corban explanation, motives application, and Gospel emphasis on new birth and new creation are retained. Both lessons have KJV passages and verse-linked insights/applications. Original PDFs are not added to the public repository.
+
+## Mark 7:24–37 addition
+
+[Teacher notes PDF](resources/mark-7-24-37-he-hath-done-all-things-well.pdf) for **He Hath Done All Things Well**, including the verse-by-verse observations and the teaching outline **The Dogs and the Deaf**.

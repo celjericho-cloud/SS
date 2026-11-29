@@ -1,6 +1,6 @@
 # The Gospel of Mark
 
-A teacher-first static Sunday school resource with approximately 10,000 words of expanded finished teaching material: **20 lessons, 131 verse-linked teaching insights and applications**, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
+A teacher-first static Sunday school resource with approximately 10,000 words of expanded finished teaching material: **21 lessons, 138 verse-linked teaching insights and applications**, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
 
 ## Publish on GitHub Pages
 
@@ -81,3 +81,7 @@ Added **Jesus Walks on Water (Mark 6:45–56)** and **Clean Hands, Dirty Hearts 
 ## Mark 8:1–21 lesson
 
 Added **Do Ye Not Yet Understand?** from the approved lesson manuscript, with the full teaching outline, personal conclusion, KJV Scripture, and 8 verse connections. The [Mark 8 KJV passage](https://www.biblegateway.com/passage/?search=Mark+8&version=KJV) and newly bundled cross-references were checked against Bible Gateway. The Mark 8 chapter filter is included.
+
+## Mark 7:24–37 lesson
+
+Added **He Hath Done All Things Well** between the Mark 7:1–23 and Mark 8:1–21 lessons, with the two-part teaching outline and seven verse connections. The [teacher notes PDF](resources/mark-7-24-37-he-hath-done-all-things-well.pdf) includes the supplied observations, lesson outline, and resources. Main passage wording follows the supplied KJV text. Newly bundled cross-references were checked against [Bible Gateway’s KJV](https://www.biblegateway.com/passage/?search=Matthew+15%3A21-28%2CIsaiah+35%3A5-6%2CRomans+1%3A16&version=KJV).

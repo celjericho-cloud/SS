@@ -5167,6 +5167,250 @@ window.STUDY = {
       ]
     },
     {
+      "id": "he-hath-done-all-things-well",
+      "title": "He Hath Done All Things Well",
+      "passage": "Mark 7:24-37",
+      "sourceTitle": "The Dogs and the Deaf lesson manuscript",
+      "pdf": "resources/mark-7-24-37-he-hath-done-all-things-well.pdf",
+      "summary": "Jesus is both powerful enough to meet our deepest needs and compassionate enough to care personally for us.",
+      "context": "Immediately after teaching about what truly makes a person unclean, Jesus encounters a Gentile woman near Tyre and Sidon and heals a deaf man in the Decapolis. The woman’s response shows humility, faith, and spiritual understanding.",
+      "refs": [
+        "Mark 5:20",
+        "Matthew 15:21-28",
+        "Romans 1:16",
+        "Isaiah 35:5-6"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "She recognizes Jesus as her only hope",
+          "verses": [
+            "Mark 7:24",
+            "Mark 7:25",
+            "Mark 7:26"
+          ],
+          "text": "She falls at His feet and begs Him to deliver her daughter. She recognizes that Jesus possesses the power to help."
+        },
+        {
+          "kind": "insight",
+          "title": "The children are fed first",
+          "verses": [
+            "Mark 7:27",
+            "Mark 7:28"
+          ],
+          "text": "Although Gentiles were sometimes disparagingly called dogs in that day, Jesus' illustration emphasizes the priority of Israel, not the permanent exclusion of Gentiles."
+        },
+        {
+          "kind": "insight",
+          "title": "She takes Jesus at His word",
+          "verses": [
+            "Mark 7:28",
+            "Mark 7:29",
+            "Mark 7:30"
+          ],
+          "text": "The woman's response reveals remarkable humility and faith. She acknowledges Israel's priority but recognizes that even the crumbs from Jesus' table are sufficient for her need."
+        },
+        {
+          "kind": "application",
+          "title": "Approach Jesus with humility and dependence",
+          "verses": [
+            "Mark 7:25",
+            "Mark 7:26",
+            "Mark 7:27",
+            "Mark 7:28",
+            "Mark 7:29",
+            "Mark 7:30"
+          ],
+          "text": "Genuine faith approaches Jesus with humility, persistence, and complete dependence upon Jesus."
+        },
+        {
+          "kind": "insight",
+          "title": "Jesus gives the man personal attention",
+          "verses": [
+            "Mark 7:31",
+            "Mark 7:32",
+            "Mark 7:33",
+            "Mark 7:34",
+            "Mark 7:35"
+          ],
+          "text": "Jesus takes the deaf man aside from the multitude and personally interacts with his condition. He places His fingers into the man's ears, spits, and touches his tongue."
+        },
+        {
+          "kind": "insight",
+          "title": "The healing echoes Isaiah’s promise",
+          "verses": [
+            "Mark 7:34",
+            "Mark 7:35",
+            "Mark 7:36",
+            "Mark 7:37"
+          ],
+          "text": "Isaiah 35:5–6: The opening of deaf ears and restoration of speech point to the promised messianic restoration. Jesus is demonstrating that He is the promised Messiah!"
+        },
+        {
+          "kind": "application",
+          "title": "Trust Jesus’ power and personal care",
+          "verses": [
+            "Mark 7:33",
+            "Mark 7:34",
+            "Mark 7:35",
+            "Mark 7:36",
+            "Mark 7:37"
+          ],
+          "text": "Jesus is both powerful enough to meet our deepest needs and compassionate enough to care personally for us."
+        }
+      ],
+      "scripture": [
+        "Mark 7:24",
+        "Mark 7:25",
+        "Mark 7:26",
+        "Mark 7:27",
+        "Mark 7:28",
+        "Mark 7:29",
+        "Mark 7:30",
+        "Mark 7:31",
+        "Mark 7:32",
+        "Mark 7:33",
+        "Mark 7:34",
+        "Mark 7:35",
+        "Mark 7:36",
+        "Mark 7:37"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "question",
+          "text": "Read Mark 7:24-37"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus had just experienced a confrontation with the Pharisees and finished teaching the crowds about what truly makes a person unclean. It's interesting that immediately after this discussion, Mark records two encounters in Gentile territory."
+        },
+        {
+          "type": "paragraph",
+          "text": "And what's particularly striking is that a Gentile woman demonstrates remarkable faith and spiritual understanding—something that stands in sharp contrast to the Pharisees and even the disciples, who have repeatedly struggled to understand Jesus."
+        },
+        {
+          "type": "paragraph",
+          "text": "The religious leaders, who possessed the Scriptures and enjoyed the privileges of being God's chosen people, failed to recognize who Jesus was. Yet here is a Gentile woman who approaches Jesus with humility, recognizes her need, and trusts in His power."
+        },
+        {
+          "type": "paragraph",
+          "text": "In these two miracles, we're going to see not only the incredible power of Jesus but also His compassion toward those who desperately need Him."
+        },
+        {
+          "type": "heading",
+          "text": "The Faith of a Gentile Woman (vv. 24–30)"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus enters Gentile territory, where a woman approaches Him concerning her demon-possessed daughter."
+        },
+        {
+          "type": "bullet",
+          "text": "She falls at His feet and begs Him to deliver her daughter. She recognizes that Jesus possesses the power to help."
+        },
+        {
+          "type": "bullet",
+          "text": "Matthew 15:21–28 gives further details. Jesus initially remains silent, but the woman continues pleading."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus explains the priority of His ministry to Israel: \"Let the children first be filled.\""
+        },
+        {
+          "type": "bullet",
+          "text": "He illustrates this priority through a household analogy. The children represent Israel, while the dogs represent Gentiles."
+        },
+        {
+          "type": "bullet",
+          "text": "Although Gentiles were sometimes disparagingly called dogs in that day, Jesus' illustration emphasizes the priority of Israel, not the permanent exclusion of Gentiles."
+        },
+        {
+          "type": "bullet",
+          "text": "The woman's response reveals remarkable humility and faith. She acknowledges Israel's priority but recognizes that even the crumbs from Jesus' table are sufficient for her need."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus commends her response and declares that her daughter has been delivered, demonstrating His authority even at a distance."
+        },
+        {
+          "type": "bullet",
+          "text": "She is one of the few in Mark who understood one of Jesus’ parables correctly and takes Him at His word."
+        },
+        {
+          "type": "application",
+          "text": "Genuine faith approaches Jesus with humility, persistence, and complete dependence upon Jesus."
+        },
+        {
+          "type": "heading",
+          "text": "The Healing of the Deaf-Mute Man (vv. 31–37)"
+        },
+        {
+          "type": "bullet",
+          "text": "Decapolis connection: Jesus travels through Decapolis, where the formerly demon-possessed man had proclaimed what Jesus had done for him (Mark 5:20). Earlier, people had asked Jesus to leave that region. Now, people are bringing a man to Him for healing! Perhaps the testimony of the demoniac contributed to this reception, although Mark doesn't explicitly tell us."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus takes the deaf man aside from the multitude and personally interacts with his condition. He places His fingers into the man's ears, spits, and touches his tongue."
+        },
+        {
+          "type": "bullet",
+          "text": "These physical actions may have communicated to the man what Jesus was about to heal. Notice the personal attention Jesus gives him."
+        },
+        {
+          "type": "bullet",
+          "text": "Contrast with the first miracle: Jesus delivered the woman's daughter from a distance, but He heals this man through personal contact. His power is not limited by distance, and His compassion is not impersonal."
+        },
+        {
+          "type": "bullet",
+          "text": "Gospel connection: Jesus personally engaged with this man's suffering. In an even greater way, the Son of God entered our broken world, took on human flesh, and bore our sins through His suffering on the cross. He came not merely to sympathize with our condition, but to save us from our sins."
+        },
+        {
+          "type": "bullet",
+          "text": "The man is immediately healed! His ears are opened, his speech is restored, and the people are astonished."
+        },
+        {
+          "type": "bullet",
+          "text": "Isaiah 35:5–6: The opening of deaf ears and restoration of speech point to the promised messianic restoration. Jesus is demonstrating that He is the promised Messiah!"
+        },
+        {
+          "type": "bullet",
+          "text": "The crowd responds with a remarkable declaration: \"He hath done all things well.\" This is a fitting summary of Jesus' works and ministry."
+        },
+        {
+          "type": "application",
+          "text": "Jesus is both powerful enough to meet our deepest needs and compassionate enough to care personally for us."
+        }
+      ],
+      "manuscript": [
+        "Read Mark 7:24-37",
+        "Jesus had just experienced a confrontation with the Pharisees and finished teaching the crowds about what truly makes a person unclean. It's interesting that immediately after this discussion, Mark records two encounters in Gentile territory.",
+        "And what's particularly striking is that a Gentile woman demonstrates remarkable faith and spiritual understanding—something that stands in sharp contrast to the Pharisees and even the disciples, who have repeatedly struggled to understand Jesus.",
+        "The religious leaders, who possessed the Scriptures and enjoyed the privileges of being God's chosen people, failed to recognize who Jesus was. Yet here is a Gentile woman who approaches Jesus with humility, recognizes her need, and trusts in His power.",
+        "In these two miracles, we're going to see not only the incredible power of Jesus but also His compassion toward those who desperately need Him.",
+        "The Faith of a Gentile Woman (vv. 24–30)",
+        "Jesus enters Gentile territory, where a woman approaches Him concerning her demon-possessed daughter.",
+        "She falls at His feet and begs Him to deliver her daughter. She recognizes that Jesus possesses the power to help.",
+        "Matthew 15:21–28 gives further details. Jesus initially remains silent, but the woman continues pleading.",
+        "Jesus explains the priority of His ministry to Israel: \"Let the children first be filled.\"",
+        "He illustrates this priority through a household analogy. The children represent Israel, while the dogs represent Gentiles.",
+        "Although Gentiles were sometimes disparagingly called dogs in that day, Jesus' illustration emphasizes the priority of Israel, not the permanent exclusion of Gentiles.",
+        "The woman's response reveals remarkable humility and faith. She acknowledges Israel's priority but recognizes that even the crumbs from Jesus' table are sufficient for her need.",
+        "Jesus commends her response and declares that her daughter has been delivered, demonstrating His authority even at a distance.",
+        "She is one of the few in Mark who understood one of Jesus’ parables correctly and takes Him at His word.",
+        "Genuine faith approaches Jesus with humility, persistence, and complete dependence upon Jesus.",
+        "The Healing of the Deaf-Mute Man (vv. 31–37)",
+        "Decapolis connection: Jesus travels through Decapolis, where the formerly demon-possessed man had proclaimed what Jesus had done for him (Mark 5:20). Earlier, people had asked Jesus to leave that region. Now, people are bringing a man to Him for healing! Perhaps the testimony of the demoniac contributed to this reception, although Mark doesn't explicitly tell us.",
+        "Jesus takes the deaf man aside from the multitude and personally interacts with his condition. He places His fingers into the man's ears, spits, and touches his tongue.",
+        "These physical actions may have communicated to the man what Jesus was about to heal. Notice the personal attention Jesus gives him.",
+        "Contrast with the first miracle: Jesus delivered the woman's daughter from a distance, but He heals this man through personal contact. His power is not limited by distance, and His compassion is not impersonal.",
+        "Gospel connection: Jesus personally engaged with this man's suffering. In an even greater way, the Son of God entered our broken world, took on human flesh, and bore our sins through His suffering on the cross. He came not merely to sympathize with our condition, but to save us from our sins.",
+        "The man is immediately healed! His ears are opened, his speech is restored, and the people are astonished.",
+        "Isaiah 35:5–6: The opening of deaf ears and restoration of speech point to the promised messianic restoration. Jesus is demonstrating that He is the promised Messiah!",
+        "The crowd responds with a remarkable declaration: \"He hath done all things well.\" This is a fitting summary of Jesus' works and ministry.",
+        "Jesus is both powerful enough to meet our deepest needs and compassionate enough to care personally for us."
+      ]
+    },
+    {
       "id": "do-ye-not-yet-understand",
       "title": "Do Ye Not Yet Understand?",
       "passage": "Mark 8:1-21",
@@ -6643,6 +6887,31 @@ window.STUDY = {
     "Philippians 1:6": "Being confident of this very thing, that he which hath begun a good work in you will perform it until the day of Jesus Christ:",
     "2 Peter 3:18": "But grow in grace, and in the knowledge of our Lord and Saviour Jesus Christ. To him be glory both now and for ever. Amen.",
     "Jeremiah 5:21": "Hear now this, O foolish people, and without understanding; which have eyes, and see not; which have ears, and hear not:",
-    "Ezekiel 12:2": "Son of man, thou dwellest in the midst of a rebellious house, which have eyes to see, and see not; they have ears to hear, and hear not: for they are a rebellious house."
+    "Ezekiel 12:2": "Son of man, thou dwellest in the midst of a rebellious house, which have eyes to see, and see not; they have ears to hear, and hear not: for they are a rebellious house.",
+    "Mark 7:24": "And from thence he arose, and went into the borders of Tyre and Sidon, and entered into an house, and would have no man know it: but he could not be hid.",
+    "Mark 7:25": "For a certain woman, whose young daughter had an unclean spirit, heard of him, and came and fell at his feet:",
+    "Mark 7:26": "The woman was a Greek, a Syrophenician by nation; and she besought him that he would cast forth the devil out of her daughter.",
+    "Mark 7:27": "But Jesus said unto her, Let the children first be filled: for it is not meet to take the children’s bread, and to cast it unto the dogs.",
+    "Mark 7:28": "And she answered and said unto him, Yes, Lord: yet the dogs under the table eat of the children’s crumbs.",
+    "Mark 7:29": "And he said unto her, For this saying go thy way; the devil is gone out of thy daughter.",
+    "Mark 7:30": "And when she was come to her house, she found the devil gone out, and her daughter laid upon the bed.",
+    "Mark 7:31": "And again, departing from the coasts of Tyre and Sidon, he came unto the sea of Galilee, through the midst of the coasts of Decapolis.",
+    "Mark 7:32": "And they bring unto him one that was deaf, and had an impediment in his speech; and they beseech him to put his hand upon him.",
+    "Mark 7:33": "And he took him aside from the multitude, and put his fingers into his ears, and he spit, and touched his tongue;",
+    "Mark 7:34": "And looking up to heaven, he sighed, and saith unto him, Ephphatha, that is, Be opened.",
+    "Mark 7:35": "And straightway his ears were opened, and the string of his tongue was loosed, and he spake plain.",
+    "Mark 7:36": "And he charged them that they should tell no man: but the more he charged them, so much the more a great deal they published it;",
+    "Mark 7:37": "And were beyond measure astonished, saying, He hath done all things well: he maketh both the deaf to hear, and the dumb to speak.",
+    "Matthew 15:21": "Then Jesus went thence, and departed into the coasts of Tyre and Sidon.",
+    "Matthew 15:22": "And, behold, a woman of Canaan came out of the same coasts, and cried unto him, saying, Have mercy on me, O Lord, thou son of David; my daughter is grievously vexed with a devil.",
+    "Matthew 15:23": "But he answered her not a word. And his disciples came and besought him, saying, Send her away; for she crieth after us.",
+    "Matthew 15:24": "But he answered and said, I am not sent but unto the lost sheep of the house of Israel.",
+    "Matthew 15:25": "Then came she and worshipped him, saying, Lord, help me.",
+    "Matthew 15:26": "But he answered and said, It is not meet to take the children's bread, and to cast it to dogs.",
+    "Matthew 15:27": "And she said, Truth, Lord: yet the dogs eat of the crumbs which fall from their masters' table.",
+    "Matthew 15:28": "Then Jesus answered and said unto her, O woman, great is thy faith: be it unto thee even as thou wilt. And her daughter was made whole from that very hour.",
+    "Isaiah 35:5": "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped.",
+    "Isaiah 35:6": "Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert.",
+    "Romans 1:16": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek."
   }
 };
