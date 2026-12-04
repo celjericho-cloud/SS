@@ -5973,6 +5973,364 @@ window.STUDY = {
       ]
     },
     {
+      "id": "the-truth-revealed",
+      "title": "The Truth Revealed",
+      "passage": "Mark 8:22-38",
+      "sourceTitle": "The Truth Revealed teaching lesson",
+      "pages": "1–3",
+      "summary": "Mark 8:22–38 reveals Jesus’ identity as the Messiah, His mission to suffer and die, and the cost of following Him.",
+      "refs": [
+        "John 6:15",
+        "Mark 2:20",
+        "Philippians 1:6"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "Partial sight and full restoration",
+          "verses": [
+            "Mark 8:22",
+            "Mark 8:23",
+            "Mark 8:24",
+            "Mark 8:25",
+            "Mark 8:26"
+          ],
+          "text": "They are much like this blind man after the first touch of Jesus. They can see, but they can't see clearly. And just as Jesus asked the blind man whether he could see anything, Jesus is about to ask His disciples a question that will reveal just how clearly they can “see.”"
+        },
+        {
+          "kind": "insight",
+          "title": "Peter confesses Jesus is the Christ",
+          "verses": [
+            "Mark 8:27",
+            "Mark 8:28",
+            "Mark 8:29",
+            "Mark 8:30"
+          ],
+          "text": "Peter confesses, “Thou art the Christ.” What a statement! The long awaited Messiah, the promised deliverer and king—Peter confesses that it’s Jesus! And now we finally arrive to the turning point of the book, and it hinges on this confession. After this, the direction of the book changes."
+        },
+        {
+          "kind": "insight",
+          "title": "The Messiah must suffer",
+          "verses": [
+            "Mark 8:31",
+            "Mark 8:32",
+            "Mark 8:33"
+          ],
+          "text": "Peter couldn’t accept that the Messiah would suffer. Peter was viewing the Messiah's mission from a human perspective rather than God's perspective, but suffering was part of God’s plan to redeem mankind. If Peter was going to oppose God’s purposes, he was in fact aligning himself with Satan’s purposes."
+        },
+        {
+          "kind": "application",
+          "title": "Conform your thinking to God’s truth",
+          "verses": [
+            "Mark 8:31",
+            "Mark 8:32",
+            "Mark 8:33"
+          ],
+          "text": "Application: When our thinking disagrees with what God reveals as truth, we must change our thinking to conform to the truth, not the other way around."
+        },
+        {
+          "kind": "application",
+          "title": "Deny yourself and follow Jesus",
+          "verses": [
+            "Mark 8:34",
+            "Mark 8:35",
+            "Mark 8:36",
+            "Mark 8:37",
+            "Mark 8:38"
+          ],
+          "text": "Understand that Jesus is not teaching us how to earn salvation. Salvation is a free gift received through faith in Jesus Christ. But the Christian life is a call to follow the One who saved us, and that way of life will cost you something."
+        }
+      ],
+      "scripture": [
+        "Mark 8:22",
+        "Mark 8:23",
+        "Mark 8:24",
+        "Mark 8:25",
+        "Mark 8:26",
+        "Mark 8:27",
+        "Mark 8:28",
+        "Mark 8:29",
+        "Mark 8:30",
+        "Mark 8:31",
+        "Mark 8:32",
+        "Mark 8:33",
+        "Mark 8:34",
+        "Mark 8:35",
+        "Mark 8:36",
+        "Mark 8:37",
+        "Mark 8:38"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "paragraph",
+          "text": "Read Mark 8:22-26 first as introduction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last week we ended with the disciples still not fully understanding Jesus and showing hardness of heart. Immediately after that is this story of the healing of this blind man, and it seems to be another seemingly random story sandwiched in the middle of this important chapter. We will find that there’s a reason this story is strategically placed right here. Remember, we last left the disciples showing their spiritual blindness, much like this man was physically blind."
+        },
+        {
+          "type": "paragraph",
+          "text": "There’s something unique about this healing compared to Jesus’ other healings. ASK: Does anyone have any guesses as to what makes this healing unique? Normally Jesus’ healings are instant, right? As soon as he touches them, or says a simple word, they are instantly healed of whatever disease they had, and this is the only recorded healing in which Jesus explicitly restores a person's health partially and then fully in two separate stages. Did you see what happened?"
+        },
+        {
+          "type": "bullet",
+          "text": "1. Partial sight restored - First, Jesus spits on his eyes, and puts his hands on them, and the result at first is partial sight. The man can see, but the people look like trees walking. This sounds a lot like my really bad eyesight without glasses. Everything is really blurry!"
+        },
+        {
+          "type": "bullet",
+          "text": "2. Full sight restored - Jesus places his hands on the man’s eyes again and his sight is fully restored. Jesus this time doesn’t ask if he can see."
+        },
+        {
+          "type": "paragraph",
+          "text": "I believe this healing illustrates physically what we are about to see in the disciples spiritually. Remember one of the questions Jesus asked the disciples in the previous passage: “Having eyes, see ye not?” The disciples have been with Jesus since the beginning of Mark. They have heard His teaching, witnessed His miracles, and even participated in His ministry. Yet they still don't see Jesus clearly. They understand some things about Him, but there is still so much they fail to understand."
+        },
+        {
+          "type": "paragraph",
+          "text": "They are much like this blind man after the first touch of Jesus. They can see, but they can't see clearly. And just as Jesus asked the blind man whether he could see anything, Jesus is about to ask His disciples a question that will reveal just how clearly they can “see.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Read Mark 8:27-38"
+        },
+        {
+          "type": "heading",
+          "text": "1) The truth about Jesus’ identity (vv27-30)"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus asks them who other people say that He is. The disciples respond with the following: John the Baptist, Elijah, or one of the prophets"
+        },
+        {
+          "type": "paragraph",
+          "text": "The more important question that Jesus asked His disciples, and (Application) one of the most important questions that we all must answer, “Who do YOU say that Jesus is?” Everyone must face this truth and decide their response. Even from these options, people recognized that Jesus was no ordinary man. The things that Jesus did on earth, the claims He made—(I like the way that C. S. Lewis puts it) Jesus is either a liar, a lunatic, or Lord."
+        },
+        {
+          "type": "bullet",
+          "text": "Peter confesses, “Thou art the Christ.” What a statement! The long awaited Messiah, the promised deliverer and king—Peter confesses that it’s Jesus! And now we finally arrive to the turning point of the book, and it hinges on this confession. After this, the direction of the book changes."
+        },
+        {
+          "type": "question",
+          "text": "REVIEW: what does Christ mean?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Christ is the Greek equivalent of the Hebrew word Messiah. Both mean “Anointed One.” So Christ = Messiah."
+        },
+        {
+          "type": "bullet",
+          "text": "Remember that the Jews had long been awaiting the Messiah. Many expected Him to be not only a spiritual deliverer but a political one! A Davidic King who would deliver Israel spiritually and politically. Many of them at this time would have expected the Messiah to deliver Israel from its enemies and restore the kingdom. Even the disciples were still anticipating the restoration of Israel's kingdom right before Jesus ascended (Acts 1:6)."
+        },
+        {
+          "type": "paragraph",
+          "text": "Supporting passages (don’t go through these for sake of time)"
+        },
+        {
+          "type": "bullet",
+          "text": "Isaiah 9:6–7 | A king reigning upon David's throne"
+        },
+        {
+          "type": "bullet",
+          "text": "Jeremiah 23:5–6 | A righteous Davidic king who would save Judah"
+        },
+        {
+          "type": "bullet",
+          "text": "Luke 1:68–75 | Deliverance from Israel's enemies"
+        },
+        {
+          "type": "bullet",
+          "text": "John 6:15 | The people attempt to make Jesus king"
+        },
+        {
+          "type": "bullet",
+          "text": "Mark 11:10 | The coming kingdom of David"
+        },
+        {
+          "type": "bullet",
+          "text": "Luke 24:21 | The expectation that Jesus would redeem Israel"
+        },
+        {
+          "type": "bullet",
+          "text": "Acts 1:6 | The restoration of Israel's kingdom"
+        },
+        {
+          "type": "bullet",
+          "text": "Just like the blind man’s sight was given by Jesus, Peter’s eyes were opened by God Himself to this truth - Matthew 16:17"
+        },
+        {
+          "type": "bullet",
+          "text": "Interesting to note that after the blind man’s sight was restored, Jesus gave him a warning, “Don’t go into the town and don’t tell anyone.” Here, after seeing the spiritual reality that Jesus is the Messiah, Jesus tells his disciples not to tell anyone."
+        },
+        {
+          "type": "paragraph",
+          "text": "Like the blind man, Peter’s eyes were open! He could see! Well, kind of…"
+        },
+        {
+          "type": "heading",
+          "text": "2) The truth about Jesus’ mission (vv31-33)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Immediately after this, Jesus teaches what the mission of the Messiah involves—suffering."
+        },
+        {
+          "type": "bullet",
+          "text": "He must suffer many things (notice that it says MUST)"
+        },
+        {
+          "type": "bullet",
+          "text": "Be rejected of the elders, and of the chief priests, and scribes"
+        },
+        {
+          "type": "bullet",
+          "text": "Be killed"
+        },
+        {
+          "type": "bullet",
+          "text": "But Jesus predicts His resurrection—He will rise again after three days"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus spake this saying “openly”—he’s previously alluded to his death in more concealed, secretive, riddle-like language (Mark 2:20), but now he’s making it clear to His disciples that He will suffer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Just a few moments after an incredible confession, Peter rebukes Jesus. Imagine taking Jesus aside and correcting Him! Then Jesus turns around and not only rebukes Peter, but calls him Satan! ASK: Why do you think Jesus called Peter, Satan?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Peter couldn’t accept that the Messiah would suffer. Peter was viewing the Messiah's mission from a human perspective rather than God's perspective, but suffering was part of God’s plan to redeem mankind. If Peter was going to oppose God’s purposes, he was in fact aligning himself with Satan’s purposes."
+        },
+        {
+          "type": "application",
+          "text": "Application: When our thinking disagrees with what God reveals as truth, we must change our thinking to conform to the truth, not the other way around."
+        },
+        {
+          "type": "paragraph",
+          "text": "Remember the blind man from the beginning of our lesson? He could see, but he couldn't see clearly. That's exactly what we see happening with Peter! Peter correctly sees that Jesus is the Messiah, but he doesn't clearly understand what the Messiah came to do. He sees Jesus as the promised King, but he couldn’t see the suffering of the cross."
+        },
+        {
+          "type": "heading",
+          "text": "3) The truth about followers of Jesus (vv. 34-38)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus turns from Peter and the disciples and calls the crowd—what He’s about to say is for everyone, including you and me."
+        },
+        {
+          "type": "paragraph",
+          "text": "Now that He’s revealed His path of suffering, rejection, and death, Jesus outlines what it really means to follow Him."
+        },
+        {
+          "type": "bullet",
+          "text": "Self-denial — “Deny himself” — My will and my desires are submitted to Jesus’ desires and will."
+        },
+        {
+          "type": "bullet",
+          "text": "Suffering — “Take up his cross” — The cross was one of the most horrific methods of execution ever invented by man. Someone who heard Jesus in this crowd would have understood the seriousness of what this meant—a willingness to give up everything, including one’s own life, to follow Jesus."
+        },
+        {
+          "type": "bullet",
+          "text": "Surrender — “Follow me” — Submit to Jesus and His teachings, recognizing that He is Lord."
+        },
+        {
+          "type": "paragraph",
+          "text": "Understand that Jesus is not teaching us how to earn salvation. Salvation is a free gift received through faith in Jesus Christ. But the Christian life is a call to follow the One who saved us, and that way of life will cost you something."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus teaches that living for ourselves ultimately leads to loss, but a life given to Christ has eternal value."
+        },
+        {
+          "type": "paragraph",
+          "text": "What good is it to gain everything this world has to offer if, in the end, we lose what matters most?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus warns against being ashamed of Him and His words. We should never be ashamed to identify with Jesus, even when the world around us rejects Him. Remember that one day Jesus will return in glory, and the approval of this world will no longer matter."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus could not be more clear on what it means to be His disciple. It is not an easy path, but the beautiful thing about Jesus is that He modeled this—He doesn’t ask us to do something He didn’t do Himself first. He took up His cross, He denied Himself, and He willingly submitted to the Father. He is our ultimate example!"
+        },
+        {
+          "type": "paragraph",
+          "text": "If you feel you are struggling with being a follower of Jesus, look to Jesus Himself as your example! He will help you live the Christian life. Philippians 1:6"
+        },
+        {
+          "type": "paragraph",
+          "text": "And so the turning point of the Book of Mark reveals extremely important things"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus is the Messiah"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus would suffer and die"
+        },
+        {
+          "type": "bullet",
+          "text": "The true cost of following Jesus"
+        }
+      ],
+      "manuscript": [
+        "Read Mark 8:22-26 first as introduction.",
+        "Last week we ended with the disciples still not fully understanding Jesus and showing hardness of heart. Immediately after that is this story of the healing of this blind man, and it seems to be another seemingly random story sandwiched in the middle of this important chapter. We will find that there’s a reason this story is strategically placed right here. Remember, we last left the disciples showing their spiritual blindness, much like this man was physically blind.",
+        "There’s something unique about this healing compared to Jesus’ other healings. ASK: Does anyone have any guesses as to what makes this healing unique? Normally Jesus’ healings are instant, right? As soon as he touches them, or says a simple word, they are instantly healed of whatever disease they had, and this is the only recorded healing in which Jesus explicitly restores a person's health partially and then fully in two separate stages. Did you see what happened?",
+        "1. Partial sight restored - First, Jesus spits on his eyes, and puts his hands on them, and the result at first is partial sight. The man can see, but the people look like trees walking. This sounds a lot like my really bad eyesight without glasses. Everything is really blurry!",
+        "2. Full sight restored - Jesus places his hands on the man’s eyes again and his sight is fully restored. Jesus this time doesn’t ask if he can see.",
+        "I believe this healing illustrates physically what we are about to see in the disciples spiritually. Remember one of the questions Jesus asked the disciples in the previous passage: “Having eyes, see ye not?” The disciples have been with Jesus since the beginning of Mark. They have heard His teaching, witnessed His miracles, and even participated in His ministry. Yet they still don't see Jesus clearly. They understand some things about Him, but there is still so much they fail to understand.",
+        "They are much like this blind man after the first touch of Jesus. They can see, but they can't see clearly. And just as Jesus asked the blind man whether he could see anything, Jesus is about to ask His disciples a question that will reveal just how clearly they can “see.”",
+        "Read Mark 8:27-38",
+        "1) The truth about Jesus’ identity (vv27-30)",
+        "Jesus asks them who other people say that He is. The disciples respond with the following: John the Baptist, Elijah, or one of the prophets",
+        "The more important question that Jesus asked His disciples, and (Application) one of the most important questions that we all must answer, “Who do YOU say that Jesus is?” Everyone must face this truth and decide their response. Even from these options, people recognized that Jesus was no ordinary man. The things that Jesus did on earth, the claims He made—(I like the way that C. S. Lewis puts it) Jesus is either a liar, a lunatic, or Lord.",
+        "Peter confesses, “Thou art the Christ.” What a statement! The long awaited Messiah, the promised deliverer and king—Peter confesses that it’s Jesus! And now we finally arrive to the turning point of the book, and it hinges on this confession. After this, the direction of the book changes.",
+        "REVIEW: what does Christ mean?",
+        "Christ is the Greek equivalent of the Hebrew word Messiah. Both mean “Anointed One.” So Christ = Messiah.",
+        "Remember that the Jews had long been awaiting the Messiah. Many expected Him to be not only a spiritual deliverer but a political one! A Davidic King who would deliver Israel spiritually and politically. Many of them at this time would have expected the Messiah to deliver Israel from its enemies and restore the kingdom. Even the disciples were still anticipating the restoration of Israel's kingdom right before Jesus ascended (Acts 1:6).",
+        "Supporting passages (don’t go through these for sake of time)",
+        "Isaiah 9:6–7 | A king reigning upon David's throne",
+        "Jeremiah 23:5–6 | A righteous Davidic king who would save Judah",
+        "Luke 1:68–75 | Deliverance from Israel's enemies",
+        "John 6:15 | The people attempt to make Jesus king",
+        "Mark 11:10 | The coming kingdom of David",
+        "Luke 24:21 | The expectation that Jesus would redeem Israel",
+        "Acts 1:6 | The restoration of Israel's kingdom",
+        "Just like the blind man’s sight was given by Jesus, Peter’s eyes were opened by God Himself to this truth - Matthew 16:17",
+        "Interesting to note that after the blind man’s sight was restored, Jesus gave him a warning, “Don’t go into the town and don’t tell anyone.” Here, after seeing the spiritual reality that Jesus is the Messiah, Jesus tells his disciples not to tell anyone.",
+        "Like the blind man, Peter’s eyes were open! He could see! Well, kind of…",
+        "2) The truth about Jesus’ mission (vv31-33)",
+        "Immediately after this, Jesus teaches what the mission of the Messiah involves—suffering.",
+        "He must suffer many things (notice that it says MUST)",
+        "Be rejected of the elders, and of the chief priests, and scribes",
+        "Be killed",
+        "But Jesus predicts His resurrection—He will rise again after three days",
+        "Jesus spake this saying “openly”—he’s previously alluded to his death in more concealed, secretive, riddle-like language (Mark 2:20), but now he’s making it clear to His disciples that He will suffer.",
+        "Just a few moments after an incredible confession, Peter rebukes Jesus. Imagine taking Jesus aside and correcting Him! Then Jesus turns around and not only rebukes Peter, but calls him Satan! ASK: Why do you think Jesus called Peter, Satan?",
+        "Peter couldn’t accept that the Messiah would suffer. Peter was viewing the Messiah's mission from a human perspective rather than God's perspective, but suffering was part of God’s plan to redeem mankind. If Peter was going to oppose God’s purposes, he was in fact aligning himself with Satan’s purposes.",
+        "Application: When our thinking disagrees with what God reveals as truth, we must change our thinking to conform to the truth, not the other way around.",
+        "Remember the blind man from the beginning of our lesson? He could see, but he couldn't see clearly. That's exactly what we see happening with Peter! Peter correctly sees that Jesus is the Messiah, but he doesn't clearly understand what the Messiah came to do. He sees Jesus as the promised King, but he couldn’t see the suffering of the cross.",
+        "3) The truth about followers of Jesus (vv. 34-38)",
+        "Jesus turns from Peter and the disciples and calls the crowd—what He’s about to say is for everyone, including you and me.",
+        "Now that He’s revealed His path of suffering, rejection, and death, Jesus outlines what it really means to follow Him.",
+        "Self-denial — “Deny himself” — My will and my desires are submitted to Jesus’ desires and will.",
+        "Suffering — “Take up his cross” — The cross was one of the most horrific methods of execution ever invented by man. Someone who heard Jesus in this crowd would have understood the seriousness of what this meant—a willingness to give up everything, including one’s own life, to follow Jesus.",
+        "Surrender — “Follow me” — Submit to Jesus and His teachings, recognizing that He is Lord.",
+        "Understand that Jesus is not teaching us how to earn salvation. Salvation is a free gift received through faith in Jesus Christ. But the Christian life is a call to follow the One who saved us, and that way of life will cost you something.",
+        "Jesus teaches that living for ourselves ultimately leads to loss, but a life given to Christ has eternal value.",
+        "What good is it to gain everything this world has to offer if, in the end, we lose what matters most?",
+        "Jesus warns against being ashamed of Him and His words. We should never be ashamed to identify with Jesus, even when the world around us rejects Him. Remember that one day Jesus will return in glory, and the approval of this world will no longer matter.",
+        "Jesus could not be more clear on what it means to be His disciple. It is not an easy path, but the beautiful thing about Jesus is that He modeled this—He doesn’t ask us to do something He didn’t do Himself first. He took up His cross, He denied Himself, and He willingly submitted to the Father. He is our ultimate example!",
+        "If you feel you are struggling with being a follower of Jesus, look to Jesus Himself as your example! He will help you live the Christian life. Philippians 1:6",
+        "And so the turning point of the Book of Mark reveals extremely important things",
+        "Jesus is the Messiah",
+        "Jesus would suffer and die",
+        "The true cost of following Jesus"
+      ]
+    },
+    {
       "id": "rebellion",
       "title": "How God Deals with Rebellion",
       "passage": "Mark 12:1-12",
@@ -6912,6 +7270,23 @@ window.STUDY = {
     "Matthew 15:28": "Then Jesus answered and said unto her, O woman, great is thy faith: be it unto thee even as thou wilt. And her daughter was made whole from that very hour.",
     "Isaiah 35:5": "Then the eyes of the blind shall be opened, and the ears of the deaf shall be unstopped.",
     "Isaiah 35:6": "Then shall the lame man leap as an hart, and the tongue of the dumb sing: for in the wilderness shall waters break out, and streams in the desert.",
-    "Romans 1:16": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek."
+    "Romans 1:16": "For I am not ashamed of the gospel of Christ: for it is the power of God unto salvation to every one that believeth; to the Jew first, and also to the Greek.",
+    "Mark 8:22": "And he cometh to Bethsaida; and they bring a blind man unto him, and besought him to touch him.",
+    "Mark 8:23": "And he took the blind man by the hand, and led him out of the town; and when he had spit on his eyes, and put his hands upon him, he asked him if he saw ought.",
+    "Mark 8:24": "And he looked up, and said, I see men as trees, walking.",
+    "Mark 8:25": "After that he put his hands again upon his eyes, and made him look up: and he was restored, and saw every man clearly.",
+    "Mark 8:26": "And he sent him away to his house, saying, Neither go into the town, nor tell it to any in the town.",
+    "Mark 8:27": "And Jesus went out, and his disciples, into the towns of Caesarea Philippi: and by the way he asked his disciples, saying unto them, Whom do men say that I am?",
+    "Mark 8:28": "And they answered, John the Baptist: but some say, Elias; and others, One of the prophets.",
+    "Mark 8:29": "And he saith unto them, But whom say ye that I am? And Peter answereth and saith unto him, Thou art the Christ.",
+    "Mark 8:30": "And he charged them that they should tell no man of him.",
+    "Mark 8:31": "And he began to teach them, that the Son of man must suffer many things, and be rejected of the elders, and of the chief priests, and scribes, and be killed, and after three days rise again.",
+    "Mark 8:32": "And he spake that saying openly. And Peter took him, and began to rebuke him.",
+    "Mark 8:33": "But when he had turned about and looked on his disciples, he rebuked Peter, saying, Get thee behind me, Satan: for thou savourest not the things that be of God, but the things that be of men.",
+    "Mark 8:34": "And when he had called the people unto him with his disciples also, he said unto them, Whosoever will come after me, let him deny himself, and take up his cross, and follow me.",
+    "Mark 8:35": "For whosoever will save his life shall lose it; but whosoever shall lose his life for my sake and the gospel’s, the same shall save it.",
+    "Mark 8:36": "For what shall it profit a man, if he shall gain the whole world, and lose his own soul?",
+    "Mark 8:37": "Or what shall a man give in exchange for his soul?",
+    "Mark 8:38": "Whosoever therefore shall be ashamed of me and of my words in this adulterous and sinful generation; of him also shall the Son of man be ashamed, when he cometh in the glory of his Father with the holy angels."
   }
 };

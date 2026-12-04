@@ -1,6 +1,6 @@
 # Completed lesson inventory
 
-The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and five subsequent lessons supplied separately. Source page ranges refer to the named PDFs.
+The study includes all 16 completed lessons from the original 69-page Book of Mark Series PDF and six subsequent lessons supplied separately. Source page ranges refer to the named PDFs.
 
 | # | Lesson | Scripture | Source | PDF pages | Connections |
 |---|---|---|---|---|---|
@@ -24,7 +24,8 @@ The study includes all 16 completed lessons from the original 69-page Book of Ma
 | 18 | Clean Hands, Dirty Hearts | Mark 7:1-23 | Clean Hands, Dirty Hearts lesson | 5–6 | 6 |
 | 19 | He Hath Done All Things Well | Mark 7:24-37 | The Dogs and the Deaf lesson manuscript | — | 7 |
 | 20 | Do Ye Not Yet Understand? | Mark 8:1-21 | Approved lesson manuscript | — | 8 |
-| 21 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
+| 21 | The Truth Revealed | Mark 8:22-38 | The Truth Revealed teaching lesson | 1–3 | 5 |
+| 22 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
 
 ## November 21 additions
 
