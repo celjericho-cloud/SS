@@ -1,6 +1,6 @@
 # The Gospel of Mark
 
-A teacher-first static Sunday school resource with approximately 10,000 words of expanded finished teaching material: **21 lessons, 138 verse-linked teaching insights and applications**, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
+A teacher-first static Sunday school resource with expanded finished teaching material: **22 lessons**, verse-linked teaching insights and applications, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
 
 ## Publish on GitHub Pages
 
@@ -16,18 +16,19 @@ See [GitHub's publishing-source instructions](https://docs.github.com/en/pages/g
 
 ## Read and explore
 
-- Choose a lesson in the library. Mobile readers open the library using the menu beside the title.
-- Search titles, teaching, context, cross-reference names, verse references, and the lesson's Scripture text. Search filters the lesson library; it does not remove text from the currently open lesson. Press `/` to focus search.
-- Filter by chapter. Cross-chapter lessons appear under either relevant chapter.
+- Open the site with no hash, or `#home`, for the literary overview: series hero, Chapter 1–16 map, and grouped lesson index. `#overview` still opens the Mark Overview lesson.
+- Choose **Lessons** to open the library drawer. Previous/Next controls sit above and below each lesson.
+- Search titles, Scripture references, and teaching notes with the header search button, `/`, or `⌘K` / `Ctrl+K`. The lesson drawer can still filter the library by word or chapter.
 - Hover or keyboard-focus a teaching point to preview its verse highlights. Click it to keep the connection selected; click it again or use **Clear selection** to release it.
 - Click a verse to show its related insights and applications. All matching notes are expanded, even if previously collapsed. A verse with no direct note says so. Hovering a verse previews associated notes without changing the selection.
 - Switch between insights and applications, collapse individual explanations, or use **Scripture only** for uninterrupted reading.
+- Teaching notes occupy the central reading column. The KJV passage sits in a sticky side panel on desktop and can be hidden for full focus. On smaller screens, use the **Scripture** button to open the passage beside the notes.
 - Expand **Background & context** and individual cross-references as needed.
-- Use A−/A+ for Scripture size and the circle button for light/dark appearance. These two preferences are saved locally if browser storage is available.
+- Use A−/A+ for Scripture size and the theme button to cycle Parchment, Light, and Dark. These preferences are saved locally if browser storage is available.
 - Each lesson has a shareable fragment link, e.g. `index.html#storm`. Browser Back/Forward restores lesson navigation.
-- Use **Print lesson** on desktop or the browser's Print command. Printing includes the complete current lesson, all notes, expanded context, and cross-references regardless of filtering or collapsed sections.
+- Use **Print** on desktop or the browser's Print command. Printing includes the complete current lesson, all notes, expanded context, and cross-references regardless of filtering or collapsed sections.
 
-No analytics, remote fonts, or network requests are used by the website. Downloaded files work offline. JavaScript is required for the lesson viewer.
+The site loads Cormorant Garamond, Lora, and Nunito Sans from Google Fonts. Lesson text, Scripture, and application logic remain local. JavaScript is required for the lesson viewer.
 
 ## Content and editorial choices
 
@@ -37,7 +38,7 @@ The teacher's framing is retained: Jesus is God, the Messiah and Son of God; rep
 
 `CONTENT.md` inventories every finished lesson and source page range. Pages refer to the PDF's printed page numbers. The storm lesson, placed last in the PDF, is organized in biblical passage order. The Mark 12 camp devotional remains a separate lesson. The Four Parables heading is extended from 4:1–33 to 4:1–34 to include the endpoint used in the source outline. The mission lesson includes 6:30 because the teaching uses the Twelve's return and report.
 
-The overview uses selected Scriptures, including Acts and 2 Timothy, rather than assigning all historical insights to Mark 1:1. The source's reference to Mark leaving at “Acts 13:12” is represented by Acts 13:13, the verse containing that event. The final lesson title for Mark 2:1–12 is expanded from “The Authority of Jesus pt. 2” to the passage heading “The Authority of Jesus to Forgive Sins.” The author overview avoids the conflicting kinship descriptions in the preliminary and finished notes and retains Colossians 4:10 as a cross-reference.
+The home page (`#home`) is a browsing overview of the series. The Mark Overview lesson remains at `#overview` and uses selected Scriptures, including Acts and 2 Timothy, rather than assigning all historical insights to Mark 1:1. The source's reference to Mark leaving at “Acts 13:12” is represented by Acts 13:13, the verse containing that event. The final lesson title for Mark 2:1–12 is expanded from “The Authority of Jesus pt. 2” to the passage heading “The Authority of Jesus to Forgive Sins.” The author overview avoids the conflicting kinship descriptions in the preliminary and finished notes and retains Colossians 4:10 as a cross-reference.
 
 ## Editing or adding a lesson
 
