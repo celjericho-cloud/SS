@@ -6331,6 +6331,510 @@ window.STUDY = {
       ]
     },
     {
+      "id": "a-faith-that-doubts",
+      "title": "A Faith that Doubts",
+      "passage": "Mark 9:14-29",
+      "sourceTitle": "Mark 9:14-29 | A Faith that Doubts",
+      "pages": "1–6",
+      "summary": "Genuine faith does not always mean the absence of doubt. The amount of our faith is not as important as Who we place our faith in.",
+      "context": "Jesus comes down from the mountain and finds the scribes questioning His disciples. A father has brought his son, who has a dumb spirit, and the disciples could not cast it out. Jesus delivers the boy and later tells the disciples that this kind can come forth by nothing but prayer and fasting.",
+      "refs": [
+        "Mark 6:7-13",
+        "Matthew 17:20",
+        "1 Peter 5:7"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "The scribes are arguing with the disciples",
+          "verses": [
+            "Mark 9:14",
+            "Mark 9:15",
+            "Mark 9:16"
+          ],
+          "text": "As Jesus comes down from the mountain, he sees the scribes arguing with the disciples. It’s possible the scribes were taking advantage of the disciples’ inability to cast out the demon, and were questioning Jesus’ authority."
+        },
+        {
+          "kind": "insight",
+          "title": "A desperate father seeks help",
+          "verses": [
+            "Mark 9:17",
+            "Mark 9:18"
+          ],
+          "text": "The father of the child, who was the one who was in real need, spoke out to Jesus. He cries out in desperation. He had faith that the disciples could cast it out, but they could not."
+        },
+        {
+          "kind": "insight",
+          "title": "Jesus uncovers the problem of faithlessness",
+          "verses": [
+            "Mark 9:19"
+          ],
+          "text": "Jesus gives a strong rebuke to these people and uncovers the problem—faithlessness. The solution to this problem: Jesus."
+        },
+        {
+          "kind": "insight",
+          "title": "An imperfect faith accepted by Jesus",
+          "verses": [
+            "Mark 9:20",
+            "Mark 9:21",
+            "Mark 9:22",
+            "Mark 9:23",
+            "Mark 9:24"
+          ],
+          "text": "The father cries out with tears, “Lord, I believe; help thou mine unbelief.” This is imperfect faith. Jesus calls out his doubt and challenges him to believe."
+        },
+        {
+          "kind": "application",
+          "title": "Bring doubt honestly to Jesus",
+          "verses": [
+            "Mark 9:23",
+            "Mark 9:24"
+          ],
+          "text": "Genuine faith does not always mean 100% absence of doubt. Jesus still responded to this father’s imperfect faith. The AMOUNT of our faith is not as important as WHO we place our faith in."
+        },
+        {
+          "kind": "insight",
+          "title": "The demon could not overpower Jesus",
+          "verses": [
+            "Mark 9:25",
+            "Mark 9:26",
+            "Mark 9:27"
+          ],
+          "text": "Jesus, after just rebuking everybody for faithlessness, does not rebuke this father for acknowledging his unbelief. Instead, he heals the boy. The demon could not overpower Jesus."
+        },
+        {
+          "kind": "insight",
+          "title": "This kind requires prayer and fasting",
+          "verses": [
+            "Mark 9:28",
+            "Mark 9:29"
+          ],
+          "text": "“this kind” - an especially difficult situation. The disciples were able to cast out demons previously. Prayer and fasting - this shows dependence on God."
+        },
+        {
+          "kind": "application",
+          "title": "Anchor your faith in Jesus Christ",
+          "verses": [
+            "Mark 9:17",
+            "Mark 9:18",
+            "Mark 9:19"
+          ],
+          "text": "The disciples failed this father, but Jesus was still perfectly capable of helping him. Your faith must ultimately be anchored in Jesus Christ and His Word."
+        },
+        {
+          "kind": "application",
+          "title": "Every situation requires dependence on God",
+          "verses": [
+            "Mark 9:28",
+            "Mark 9:29"
+          ],
+          "text": "Every situation requires dependence upon God, even those we've successfully faced before. Prayer is dependence upon God. It is a realization that you have no power on your own and you must give it to God."
+        }
+      ],
+      "scripture": [
+        "Mark 9:14",
+        "Mark 9:15",
+        "Mark 9:16",
+        "Mark 9:17",
+        "Mark 9:18",
+        "Mark 9:19",
+        "Mark 9:20",
+        "Mark 9:21",
+        "Mark 9:22",
+        "Mark 9:23",
+        "Mark 9:24",
+        "Mark 9:25",
+        "Mark 9:26",
+        "Mark 9:27",
+        "Mark 9:28",
+        "Mark 9:29"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "heading",
+          "text": "Verse-by-verse observations"
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mark 9:14–18"
+        },
+        {
+          "type": "bullet",
+          "text": "They were coming down from the mountain."
+        },
+        {
+          "type": "bullet",
+          "text": "The scribes were arguing with the disciples—the next few verses give a suggestion as to what they were arguing about."
+        },
+        {
+          "type": "bullet",
+          "text": "They were likely arguing with the disciples on why they could not cast out this demon, perhaps using this situation for their advantage."
+        },
+        {
+          "type": "bullet",
+          "text": "The father of the child, who was the one who was in real need, spoke out to Jesus. He cries out in desperation."
+        },
+        {
+          "type": "bullet",
+          "text": "His son had been like this since he was a child, perhaps he was an adult already (v20)."
+        },
+        {
+          "type": "bullet",
+          "text": "The evil spirit would cause the boy harm."
+        },
+        {
+          "type": "bullet",
+          "text": "He had faith that the disciples could cast it out, but they could not."
+        },
+        {
+          "type": "bullet",
+          "text": "This perhaps must have affected his faith somewhat and caused disappointment. That’s my imagination though, not in the text."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mark 9:19"
+        },
+        {
+          "type": "paragraph",
+          "text": "Who was Jesus talking to? The disciples? The scribes? The crowd? The father of the child? I think it was a mixture of the disciples and scribes. The scribes for arguing with the disciples (possibly using this situation to question the disciples’/Jesus’ authority); the disciples for not being able to cast them out."
+        },
+        {
+          "type": "bullet",
+          "text": "Notice Jesus’ rebuke: faithlessness."
+        },
+        {
+          "type": "bullet",
+          "text": "Matthew says that the disciples’ problem was unbelief."
+        },
+        {
+          "type": "bullet",
+          "text": "The solution to this problem: Jesus."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mark 9:20–24"
+        },
+        {
+          "type": "bullet",
+          "text": "This unclean spirit was different. It did not fall to the feet of Jesus like other demons in Mark."
+        },
+        {
+          "type": "bullet",
+          "text": "The father shows signs of faithlessness in v22, “if thou canst do any thing”."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus calls out his doubt and challenges him to believe."
+        },
+        {
+          "type": "bullet",
+          "text": "The man responds amazingly. He says he believes, but he acknowledges that there is some unbelief in his heart. He asks Jesus for help."
+        },
+        {
+          "type": "bullet",
+          "text": "This is imperfect faith."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mark 9:25–27"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus, after just rebuking everybody for faithlessness, does not rebuke this father for acknowledging his unbelief. Instead, he heals the boy."
+        },
+        {
+          "type": "bullet",
+          "text": "The demon could not overpower Jesus."
+        },
+        {
+          "type": "heading",
+          "level": 4,
+          "text": "Mark 9:28–29"
+        },
+        {
+          "type": "bullet",
+          "text": "“this kind” - an especially difficult situation. The disciples were able to cast out demons previously."
+        },
+        {
+          "type": "bullet",
+          "text": "Prayer and fasting - this shows dependence on God."
+        },
+        {
+          "type": "heading",
+          "text": "Put a question on the screen before you begin reading:"
+        },
+        {
+          "type": "question",
+          "text": "If I believe in God but still struggle with doubt, is my faith genuine?"
+        },
+        {
+          "type": "question",
+          "text": "Is doubt always an indication of a lack of faith?"
+        },
+        {
+          "type": "question",
+          "text": "Does God require perfect faith before He will answer our prayers?"
+        },
+        {
+          "type": "question",
+          "text": "How should we respond when we struggle with unbelief?"
+        },
+        {
+          "type": "heading",
+          "text": "1. A Desperate Father Seeks Help (vv. 14–19)"
+        },
+        {
+          "type": "paragraph",
+          "text": "As Jesus comes down from the mountain, he sees the scribes arguing with the disciples."
+        },
+        {
+          "type": "question",
+          "text": "ASK: What do you think they were arguing about?"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus asks what they were arguing about, and a father speaks up from the crowd."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s possible the scribes were taking advantage of the disciples’ inability to cast out the demon, and were questioning Jesus’ authority."
+        },
+        {
+          "type": "question",
+          "text": "ASK: were the disciples able to cast out demons before this? Yes, Mark 6 tells us they were casting out demons in the power of Jesus’."
+        },
+        {
+          "type": "paragraph",
+          "text": "Imagine yourself in shoes of this father who was desperate to heal his son."
+        },
+        {
+          "type": "paragraph",
+          "text": "The passage tells us this evil spirit has been harming his son, likely, for years (“of a child”)."
+        },
+        {
+          "type": "paragraph",
+          "text": "He hears of Jesus’ so he tries to bring his son to Jesus. Because Jesus is gone, he asks the disciples to cast the demon out, but they are unable. He probably heard how they were able to cast out demons in the past. This must have been a disappointment."
+        },
+        {
+          "type": "paragraph",
+          "text": "The disciples’ failure may have affected the faith of the man. In v22, he has glimpses of doubt, “if thou canst do any thing…”"
+        },
+        {
+          "type": "application",
+          "text": "Application: If you are around long enough, there will likely come a time when someone you greatly respect spiritually will disappoint you. There have been men I've known who were gifted preachers and incredible Bible teachers who eventually disqualified themselves from ministry because of sin. When someone you look up to spiritually falls into sin, it can be devastating. It can cause you to question everything they've ever taught you. It may even cause you to question your own faith. But let me ask you something. Did their failure change anything about who Jesus is? Did their sin suddenly make the Word of God untrue? The disciples failed this father, but Jesus was still perfectly capable of helping him. That's why it's so important for you to develop your own walk with God. You cannot spend your entire Christian life living off your parents' faith, your pastor's faith, your teachers' faith, or your youth pastor's faith. We ought to respect and honor our spiritual leaders, but always remember this statement. “The best of men are men at best.” Your faith must ultimately be anchored in Jesus Christ and His Word."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus gives a strong rebuke to these people and uncovers the problem—faithlessness."
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples’ showed their lack of faith in their inability to cast out this demon. Matthew 17:20"
+        },
+        {
+          "type": "bullet",
+          "text": "The scribes showed their lack of faith in their arguing with the disciples"
+        },
+        {
+          "type": "bullet",
+          "text": "The father showed his lack of faith in his doubt of Jesus’ ability to heal (v22)"
+        },
+        {
+          "type": "paragraph",
+          "text": "Yet we are about to see what happens next when Jesus confronts the father’s lack of faith head on."
+        },
+        {
+          "type": "heading",
+          "text": "2. An Imperfect Faith Accepted by Jesus (vv. 20–27)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The solution to this problem of course was Jesus— “bring him unto me.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus was not powerless at all against this demon."
+        },
+        {
+          "type": "paragraph",
+          "text": "The father, possibly in a state of doubt and hopelessness after the disciples’ failure, asks Jesus for help, but there’s a glimpse of doubt in his words, “If thou canst do any thing…”"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus turns it back to him — “If thou canst believe.” The problem was not Jesus’ lack of power, but the man’s lack of faith."
+        },
+        {
+          "type": "paragraph",
+          "text": "The father cries out with tears, “Lord, I believe; help thou mine unbelief.”"
+        },
+        {
+          "type": "bullet",
+          "text": "We see that this father saw Jesus with complete authority - he called Jesus “Lord”."
+        },
+        {
+          "type": "bullet",
+          "text": "He says he believes, but he acknowledges the unbelief still present in his heart."
+        },
+        {
+          "type": "paragraph",
+          "text": "Just like Jesus was the only answer for the man’s son, Jesus was the only answer for the doubt in this man’s heart."
+        },
+        {
+          "type": "question",
+          "text": "ASK: How does Jesus respond to this? He heals his son."
+        },
+        {
+          "type": "application",
+          "text": "Application: Genuine faith does not always mean 100% absence of doubt. Jesus still responded to this father’s imperfect faith. What we must be willing to do is acknowledge our doubt, and give it to Jesus. The AMOUNT of our faith is not as important as WHO we place our faith in. God graciously responds to imperfect faith placed in a perfect Savior."
+        },
+        {
+          "type": "paragraph",
+          "text": "Is there something in your life that you feel is out of your control? Is it something going on at home? Maybe nobody knows what you’re going through and you think there’s no way God can’t use this for good. You’re worried about asking for help because you don’t know how God will answer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Can I encourage you to bring it to God and just be honest with Him?"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Father, I have this situation, and if I’m being honest there’s some doubt in my heart whether or not you can help me or use it for your glory. Could you help me overcome the unbelief in my own heart? I trust you and have faith, but I’m just struggling right now.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "The answer to weak faith is to look to a strong Savior."
+        },
+        {
+          "type": "paragraph",
+          "text": "If you’re struggling with a weakness in your Christian faith, be honest and bring it to God for help. “Casting all your care upon Him, for He careth for you.” I Peter 5:7"
+        },
+        {
+          "type": "heading",
+          "text": "3. Every Situation Requires Dependence on God (vv. 28–29)"
+        },
+        {
+          "type": "paragraph",
+          "text": "The disciples ask Jesus separately why they were not able to cast out this demon when they were able to in the past."
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus says the answer is prayer and fasting."
+        },
+        {
+          "type": "paragraph",
+          "text": "Prayer is dependence upon God. It is a realization that you have no power on your own and you must give it to God."
+        },
+        {
+          "type": "paragraph",
+          "text": "It’s also possible that the disciples were relying on past victories to achieve present success, rather than relying on God."
+        },
+        {
+          "type": "question",
+          "text": "If someone were to look at your prayer life, could they tell that you are someone who is dependent on God?"
+        },
+        {
+          "type": "application",
+          "text": "Application: Every situation requires dependence upon God, even those we've successfully faced before. You can become so familiar with teaching a Sunday school lesson that you forget to pray before teaching. You can become so comfortable singing in church that you forget to ask God to use you. You can experience victory over a particular sin and begin to think you're strong enough to overcome it on your own. You can become so accustomed to living the Christian life that you begin attempting to live it in your own strength."
+        },
+        {
+          "type": "heading",
+          "text": "Application questions"
+        },
+        {
+          "type": "question",
+          "text": "Where is your faith anchored? — In imperfect people or in Jesus Christ?"
+        },
+        {
+          "type": "question",
+          "text": "What do you do with your doubts? — Do you entertain them, conceal them, or bring them to Christ?"
+        },
+        {
+          "type": "question",
+          "text": "How dependent are you upon God? — What does your prayer life reveal?"
+        }
+      ],
+      "manuscript": [
+        "Verse-by-verse observations",
+        "Mark 9:14–18",
+        "They were coming down from the mountain.",
+        "The scribes were arguing with the disciples—the next few verses give a suggestion as to what they were arguing about.",
+        "They were likely arguing with the disciples on why they could not cast out this demon, perhaps using this situation for their advantage.",
+        "The father of the child, who was the one who was in real need, spoke out to Jesus. He cries out in desperation.",
+        "His son had been like this since he was a child, perhaps he was an adult already (v20).",
+        "The evil spirit would cause the boy harm.",
+        "He had faith that the disciples could cast it out, but they could not.",
+        "This perhaps must have affected his faith somewhat and caused disappointment. That’s my imagination though, not in the text.",
+        "Mark 9:19",
+        "Who was Jesus talking to? The disciples? The scribes? The crowd? The father of the child? I think it was a mixture of the disciples and scribes. The scribes for arguing with the disciples (possibly using this situation to question the disciples’/Jesus’ authority); the disciples for not being able to cast them out.",
+        "Notice Jesus’ rebuke: faithlessness.",
+        "Matthew says that the disciples’ problem was unbelief.",
+        "The solution to this problem: Jesus.",
+        "Mark 9:20–24",
+        "This unclean spirit was different. It did not fall to the feet of Jesus like other demons in Mark.",
+        "The father shows signs of faithlessness in v22, “if thou canst do any thing”.",
+        "Jesus calls out his doubt and challenges him to believe.",
+        "The man responds amazingly. He says he believes, but he acknowledges that there is some unbelief in his heart. He asks Jesus for help.",
+        "This is imperfect faith.",
+        "Mark 9:25–27",
+        "Jesus, after just rebuking everybody for faithlessness, does not rebuke this father for acknowledging his unbelief. Instead, he heals the boy.",
+        "The demon could not overpower Jesus.",
+        "Mark 9:28–29",
+        "“this kind” - an especially difficult situation. The disciples were able to cast out demons previously.",
+        "Prayer and fasting - this shows dependence on God.",
+        "Put a question on the screen before you begin reading:",
+        "If I believe in God but still struggle with doubt, is my faith genuine?",
+        "Is doubt always an indication of a lack of faith?",
+        "Does God require perfect faith before He will answer our prayers?",
+        "How should we respond when we struggle with unbelief?",
+        "1. A Desperate Father Seeks Help (vv. 14–19)",
+        "As Jesus comes down from the mountain, he sees the scribes arguing with the disciples.",
+        "ASK: What do you think they were arguing about?",
+        "Jesus asks what they were arguing about, and a father speaks up from the crowd.",
+        "It’s possible the scribes were taking advantage of the disciples’ inability to cast out the demon, and were questioning Jesus’ authority.",
+        "ASK: were the disciples able to cast out demons before this? Yes, Mark 6 tells us they were casting out demons in the power of Jesus’.",
+        "Imagine yourself in shoes of this father who was desperate to heal his son.",
+        "The passage tells us this evil spirit has been harming his son, likely, for years (“of a child”).",
+        "He hears of Jesus’ so he tries to bring his son to Jesus. Because Jesus is gone, he asks the disciples to cast the demon out, but they are unable. He probably heard how they were able to cast out demons in the past. This must have been a disappointment.",
+        "The disciples’ failure may have affected the faith of the man. In v22, he has glimpses of doubt, “if thou canst do any thing…”",
+        "Application: If you are around long enough, there will likely come a time when someone you greatly respect spiritually will disappoint you. There have been men I've known who were gifted preachers and incredible Bible teachers who eventually disqualified themselves from ministry because of sin. When someone you look up to spiritually falls into sin, it can be devastating. It can cause you to question everything they've ever taught you. It may even cause you to question your own faith. But let me ask you something. Did their failure change anything about who Jesus is? Did their sin suddenly make the Word of God untrue? The disciples failed this father, but Jesus was still perfectly capable of helping him. That's why it's so important for you to develop your own walk with God. You cannot spend your entire Christian life living off your parents' faith, your pastor's faith, your teachers' faith, or your youth pastor's faith. We ought to respect and honor our spiritual leaders, but always remember this statement. “The best of men are men at best.” Your faith must ultimately be anchored in Jesus Christ and His Word.",
+        "Jesus gives a strong rebuke to these people and uncovers the problem—faithlessness.",
+        "The disciples’ showed their lack of faith in their inability to cast out this demon. Matthew 17:20",
+        "The scribes showed their lack of faith in their arguing with the disciples",
+        "The father showed his lack of faith in his doubt of Jesus’ ability to heal (v22)",
+        "Yet we are about to see what happens next when Jesus confronts the father’s lack of faith head on.",
+        "2. An Imperfect Faith Accepted by Jesus (vv. 20–27)",
+        "The solution to this problem of course was Jesus— “bring him unto me.”",
+        "Jesus was not powerless at all against this demon.",
+        "The father, possibly in a state of doubt and hopelessness after the disciples’ failure, asks Jesus for help, but there’s a glimpse of doubt in his words, “If thou canst do any thing…”",
+        "Jesus turns it back to him — “If thou canst believe.” The problem was not Jesus’ lack of power, but the man’s lack of faith.",
+        "The father cries out with tears, “Lord, I believe; help thou mine unbelief.”",
+        "We see that this father saw Jesus with complete authority - he called Jesus “Lord”.",
+        "He says he believes, but he acknowledges the unbelief still present in his heart.",
+        "Just like Jesus was the only answer for the man’s son, Jesus was the only answer for the doubt in this man’s heart.",
+        "ASK: How does Jesus respond to this? He heals his son.",
+        "Application: Genuine faith does not always mean 100% absence of doubt. Jesus still responded to this father’s imperfect faith. What we must be willing to do is acknowledge our doubt, and give it to Jesus. The AMOUNT of our faith is not as important as WHO we place our faith in. God graciously responds to imperfect faith placed in a perfect Savior.",
+        "Is there something in your life that you feel is out of your control? Is it something going on at home? Maybe nobody knows what you’re going through and you think there’s no way God can’t use this for good. You’re worried about asking for help because you don’t know how God will answer.",
+        "Can I encourage you to bring it to God and just be honest with Him?",
+        "“Father, I have this situation, and if I’m being honest there’s some doubt in my heart whether or not you can help me or use it for your glory. Could you help me overcome the unbelief in my own heart? I trust you and have faith, but I’m just struggling right now.”",
+        "The answer to weak faith is to look to a strong Savior.",
+        "If you’re struggling with a weakness in your Christian faith, be honest and bring it to God for help. “Casting all your care upon Him, for He careth for you.” I Peter 5:7",
+        "3. Every Situation Requires Dependence on God (vv. 28–29)",
+        "The disciples ask Jesus separately why they were not able to cast out this demon when they were able to in the past.",
+        "Jesus says the answer is prayer and fasting.",
+        "Prayer is dependence upon God. It is a realization that you have no power on your own and you must give it to God.",
+        "It’s also possible that the disciples were relying on past victories to achieve present success, rather than relying on God.",
+        "If someone were to look at your prayer life, could they tell that you are someone who is dependent on God?",
+        "Application: Every situation requires dependence upon God, even those we've successfully faced before. You can become so familiar with teaching a Sunday school lesson that you forget to pray before teaching. You can become so comfortable singing in church that you forget to ask God to use you. You can experience victory over a particular sin and begin to think you're strong enough to overcome it on your own. You can become so accustomed to living the Christian life that you begin attempting to live it in your own strength.",
+        "Application questions",
+        "Where is your faith anchored? — In imperfect people or in Jesus Christ?",
+        "What do you do with your doubts? — Do you entertain them, conceal them, or bring them to Christ?",
+        "How dependent are you upon God? — What does your prayer life reveal?"
+      ]
+    },
+    {
       "id": "rebellion",
       "title": "How God Deals with Rebellion",
       "passage": "Mark 12:1-12",
@@ -7287,6 +7791,24 @@ window.STUDY = {
     "Mark 8:35": "For whosoever will save his life shall lose it; but whosoever shall lose his life for my sake and the gospel’s, the same shall save it.",
     "Mark 8:36": "For what shall it profit a man, if he shall gain the whole world, and lose his own soul?",
     "Mark 8:37": "Or what shall a man give in exchange for his soul?",
-    "Mark 8:38": "Whosoever therefore shall be ashamed of me and of my words in this adulterous and sinful generation; of him also shall the Son of man be ashamed, when he cometh in the glory of his Father with the holy angels."
+    "Mark 8:38": "Whosoever therefore shall be ashamed of me and of my words in this adulterous and sinful generation; of him also shall the Son of man be ashamed, when he cometh in the glory of his Father with the holy angels.",
+    "Mark 9:14": "And when he came to his disciples, he saw a great multitude about them, and the scribes questioning with them.",
+    "Mark 9:15": "And straightway all the people, when they beheld him, were greatly amazed, and running to him saluted him.",
+    "Mark 9:16": "And he asked the scribes, What question ye with them?",
+    "Mark 9:17": "And one of the multitude answered and said, Master, I have brought unto thee my son, which hath a dumb spirit;",
+    "Mark 9:18": "And wheresoever he taketh him, he teareth him: and he foameth, and gnasheth with his teeth, and pineth away: and I spake to thy disciples that they should cast him out; and they could not.",
+    "Mark 9:19": "He answereth him, and saith, O faithless generation, how long shall I be with you? how long shall I suffer you? bring him unto me.",
+    "Mark 9:20": "And they brought him unto him: and when he saw him, straightway the spirit tare him; and he fell on the ground, and wallowed foaming.",
+    "Mark 9:21": "And he asked his father, How long is it ago since this came unto him? And he said, Of a child.",
+    "Mark 9:22": "And ofttimes it hath cast him into the fire, and into the waters, to destroy him: but if thou canst do any thing, have compassion on us, and help us.",
+    "Mark 9:23": "Jesus said unto him, If thou canst believe, all things are possible to him that believeth.",
+    "Mark 9:24": "And straightway the father of the child cried out, and said with tears, Lord, I believe; help thou mine unbelief.",
+    "Mark 9:25": "When Jesus saw that the people came running together, he rebuked the foul spirit, saying unto him, Thou dumb and deaf spirit, I charge thee, come out of him, and enter no more into him.",
+    "Mark 9:26": "And the spirit cried, and rent him sore, and came out of him: and he was as one dead; insomuch that many said, He is dead.",
+    "Mark 9:27": "But Jesus took him by the hand, and lifted him up; and he arose.",
+    "Mark 9:28": "And when he was come into the house, his disciples asked him privately, Why could not we cast him out?",
+    "Mark 9:29": "And he said unto them, This kind can come forth by nothing, but by prayer and fasting.",
+    "Matthew 17:20": "And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.",
+    "1 Peter 5:7": "Casting all your care upon him; for he careth for you."
   }
 };
