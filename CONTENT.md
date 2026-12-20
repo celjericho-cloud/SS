@@ -25,8 +25,9 @@ The study includes all 16 completed lessons from the original 69-page Book of Ma
 | 19 | He Hath Done All Things Well | Mark 7:24-37 | The Dogs and the Deaf lesson manuscript | — | 7 |
 | 20 | Do Ye Not Yet Understand? | Mark 8:1-21 | Approved lesson manuscript | — | 8 |
 | 21 | The Truth Revealed | Mark 8:22-38 | The Truth Revealed teaching lesson | 1–3 | 5 |
-| 22 | A Faith that Doubts | Mark 9:14-29 | Mark 9:14-29 \| A Faith that Doubts | 1–6 | 9 |
-| 23 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
+| 22 | The Truth | Mark 9:1-13 | Mark 9:1-13 \| The Truth | 1–7 | 9 |
+| 23 | A Faith that Doubts | Mark 9:14-29 | Mark 9:14-29 \| A Faith that Doubts | 1–6 | 9 |
+| 24 | How God Deals with Rebellion | Mark 12:1-12 | Book of Mark Series | 21–27 | 8 |
 
 ## November 21 additions
 
@@ -38,6 +39,10 @@ Clean Hands, Dirty Hearts follows the finished lesson on pages 5–6 of `Mark 7_
 
 [Teacher notes PDF](resources/mark-7-24-37-he-hath-done-all-things-well.pdf) for **He Hath Done All Things Well**, including the verse-by-verse observations and the teaching outline **The Dogs and the Deaf**.
 
+## Mark 9:1–13 addition
+
+Added **The Truth** from the seven-page Logos export `Mark 9:1-13 | The Truth`, dated December 19, 2026. The lesson keeps the preliminary observations, NAC commentary quotations, Moses and Elijah background notes, the teaching outline **What the Transfiguration Shows Us**, the 2 Peter 1:16–21 points, the application, and the Moses’ encounter with God summary. Repeated export blocks at the page breaks are consolidated, including the Moses and Elijah notes that repeat from page 1 onto page 2 and the Moses summary that repeats from page 6 onto page 7. The lesson appears after Mark 8:22–38 and before Mark 9:14–29, with KJV Scripture for Mark 9:1–13 and nine verse connections. Cross-references cited in the teaching are bundled locally.
+
 ## Mark 9:14–29 addition
 
-Added **A Faith that Doubts** from the six-page Logos export `Mark 9:14-29 | A Faith that Doubts`, dated December 19, 2026. The lesson keeps the verse-by-verse observations, the three-part teaching outline, opening discussion questions, applications, and closing application questions. Repeated export blocks at the page breaks are consolidated, including the paragraph that begins “Who was Jesus talking to?” The lesson appears after Mark 8:22–38 and before Mark 12:1–12, with KJV Scripture for Mark 9:14–29 and nine verse connections. Cross-references cited in the teaching—Mark 6:7–13, Matthew 17:20, and 1 Peter 5:7—are bundled locally.
+Added **A Faith that Doubts** from the six-page Logos export `Mark 9:14-29 | A Faith that Doubts`, dated December 19, 2026. The lesson keeps the verse-by-verse observations, the three-part teaching outline, opening discussion questions, applications, and closing application questions. Repeated export blocks at the page breaks are consolidated, including the paragraph that begins “Who was Jesus talking to?” The lesson appears after Mark 9:1–13 and before Mark 12:1–12, with KJV Scripture for Mark 9:14–29 and nine verse connections. Cross-references cited in the teaching—Mark 6:7–13, Matthew 17:20, and 1 Peter 5:7—are bundled locally.
