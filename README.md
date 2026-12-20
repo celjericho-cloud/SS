@@ -1,6 +1,6 @@
 # The Gospel of Mark
 
-A teacher-first static Sunday school resource with expanded finished teaching material: **22 lessons**, verse-linked teaching insights and applications, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
+A teacher-first static Sunday school resource with expanded finished teaching material: **24 lessons**, verse-linked teaching insights and applications, and locally bundled King James Version Scripture. Open `index.html` in a browser to use it immediately. There is no install, build, API key, or server requirement.
 
 ## Publish on GitHub Pages
 
@@ -86,3 +86,7 @@ Added **Do Ye Not Yet Understand?** from the approved lesson manuscript, with th
 ## Mark 7:24–37 lesson
 
 Added **He Hath Done All Things Well** between the Mark 7:1–23 and Mark 8:1–21 lessons, with the two-part teaching outline and seven verse connections. The [teacher notes PDF](resources/mark-7-24-37-he-hath-done-all-things-well.pdf) includes the supplied observations, lesson outline, and resources. Main passage wording follows the supplied KJV text. Newly bundled cross-references were checked against [Bible Gateway’s KJV](https://www.biblegateway.com/passage/?search=Matthew+15%3A21-28%2CIsaiah+35%3A5-6%2CRomans+1%3A16&version=KJV).
+
+## Mark 9:1–13 lesson
+
+Added **The Truth** between the Mark 8:22–38 and Mark 9:14–29 lessons, with the preliminary observations, Moses and Elijah background, three-part Transfiguration outline, 2 Peter 1:16–21 points, application, and Moses’ encounter with God summary. Repeated Logos export blocks at the page breaks are consolidated. KJV Scripture for Mark 9:1–13 and the cited cross-references are bundled locally.

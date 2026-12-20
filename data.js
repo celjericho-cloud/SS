@@ -6331,6 +6331,640 @@ window.STUDY = {
       ]
     },
     {
+      "id": "the-truth",
+      "title": "The Truth",
+      "passage": "Mark 9:1-13",
+      "sourceTitle": "Mark 9:1-13 | The Truth",
+      "pages": "1–7",
+      "summary": "The Transfiguration shows the glory, supremacy, and suffering of Jesus. Because we know Who Jesus is, let us obey the Father and listen to Him.",
+      "context": "After teaching that the Messiah must suffer and that disciples must take up the cross, Jesus takes Peter, James, and John up a high mountain. He is transfigured before them, Moses and Elijah appear, and the Father identifies Jesus as His beloved Son and commands them to hear Him. Coming down the mountain, Jesus teaches that Elijah has come and that the Son of man must suffer.",
+      "refs": [
+        "Mark 8:38",
+        "Exodus 19:16-20",
+        "Exodus 33:5-9",
+        "Exodus 33:18-23",
+        "Exodus 34:5-9",
+        "Exodus 34:29-35",
+        "Deuteronomy 18:15",
+        "Deuteronomy 34:5-6",
+        "1 Kings 19:8-18",
+        "2 Kings 2:11",
+        "Malachi 3:1",
+        "Malachi 4:4-6",
+        "Isaiah 52:13-15",
+        "Isaiah 53:1-12",
+        "Matthew 17:13",
+        "Luke 1:17",
+        "Luke 9:30-32",
+        "John 1:21",
+        "Hebrews 1:1-3",
+        "Hebrews 3:5-6",
+        "2 Peter 1:16-21",
+        "Revelation 11:3-12"
+      ],
+      "points": [
+        {
+          "kind": "insight",
+          "title": "The kingdom of God come with power",
+          "verses": [
+            "Mark 9:1"
+          ],
+          "text": "This is said within the context of the end of ch8. Jesus is talking to the disciples and the crowd. There were people present in the group he was talking to who would not die until they saw the Kingdom of God come with power. I believe it’s most likely one of two options. The resurrection of Jesus and the transfiguration."
+        },
+        {
+          "kind": "insight",
+          "title": "Jesus is transfigured on the mountain",
+          "verses": [
+            "Mark 9:2",
+            "Mark 9:3"
+          ],
+          "text": "Jesus takes the inner circle - Peter, James, and John. Transfigured means changed in appearance. shining - intense brightness. Recalls God’s shekinah glory in the OT."
+        },
+        {
+          "kind": "insight",
+          "title": "Moses and Elijah appear with Jesus",
+          "verses": [
+            "Mark 9:4"
+          ],
+          "text": "Moses represents the law; Elijah represents the prophets. Moses also shone from God’s reflected glory, but it was not his own (Exodus 34:29-35). Jesus’ radiance was from His own glory. Luke 9:31 tells us that they were talking to Jesus about his coming death."
+        },
+        {
+          "kind": "insight",
+          "title": "The Father singles out Jesus: hear Him",
+          "verses": [
+            "Mark 9:5",
+            "Mark 9:6",
+            "Mark 9:7",
+            "Mark 9:8"
+          ],
+          "text": "Peter wanted to make three tabernacles honoring all three of them. The Father then singles out Jesus— “Hear him”. Jesus is not just another messenger or prophet—He is the ultimate revelation of the glory of God."
+        },
+        {
+          "kind": "insight",
+          "title": "A glimpse of glory before the suffering",
+          "verses": [
+            "Mark 9:9",
+            "Mark 9:10"
+          ],
+          "text": "The disciples seemed to have not fully understood the transfiguration, so they were asked to keep silence. The transfiguration was a glimpse of Jesus’ glory. Suffering preceded the future glory that will be fully realized in the Second Coming."
+        },
+        {
+          "kind": "insight",
+          "title": "Elijah has come, and the Son of man must suffer",
+          "verses": [
+            "Mark 9:11",
+            "Mark 9:12",
+            "Mark 9:13"
+          ],
+          "text": "Jesus emphasizes that Scripture teaches that the Son of Man must suffer. Matthew 17:13 - Jesus is talking about John the Baptist. John was not literally Elijah reincarnated (John 1:21) but he came in the spirit and power of Elijah Luke 1:17."
+        },
+        {
+          "kind": "insight",
+          "title": "Glory, supremacy, and suffering of Jesus",
+          "verses": [
+            "Mark 9:2",
+            "Mark 9:3",
+            "Mark 9:7",
+            "Mark 9:12"
+          ],
+          "text": "The transfiguration shows us the glory, supremacy, and suffering of Jesus. Jesus’ suffering is not a contradiction to His glory, but a necessary part of His mission to save us."
+        },
+        {
+          "kind": "application",
+          "title": "Listen to Jesus",
+          "verses": [
+            "Mark 9:7"
+          ],
+          "text": "Because we know Who Jesus is, let us obey the command of the Father and listen to Him. Do you realize the supreme place of Jesus in your own life? Do you strive to listen and obey what He teaches?"
+        },
+        {
+          "kind": "application",
+          "title": "Jesus’ suffering does not negate His glory",
+          "verses": [
+            "Mark 9:9",
+            "Mark 9:12"
+          ],
+          "text": "Jesus’ suffering does not negate His glory. Christ’s suffering and death did not invalidate the promises concerning His future kingdom."
+        }
+      ],
+      "scripture": [
+        "Mark 9:1",
+        "Mark 9:2",
+        "Mark 9:3",
+        "Mark 9:4",
+        "Mark 9:5",
+        "Mark 9:6",
+        "Mark 9:7",
+        "Mark 9:8",
+        "Mark 9:9",
+        "Mark 9:10",
+        "Mark 9:11",
+        "Mark 9:12",
+        "Mark 9:13"
+      ],
+      "teachingBlocks": [
+        {
+          "type": "heading",
+          "text": "Preliminary observations"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:1",
+          "level": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "This is said within the context of the end of ch8. Jesus is talking to the disciples and the crowd. There were people present in the group he was talking to who would not die until they saw the Kingdom of God come with power."
+        },
+        {
+          "type": "paragraph",
+          "text": "a lot of suggestions as to interpretations for what this means. I believe it’s most likely one of two options. The resurrection of Jesus and the transfiguration."
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:2",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus takes the inner circle - Peter, James, and John"
+        },
+        {
+          "type": "bullet",
+          "text": "“High Mountain” - who else saw God’s glory on a mountain?"
+        },
+        {
+          "type": "bullet",
+          "text": "Transfigured means changed in appearance. v3 describes the change"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:3",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "shining - intense brightness. Recalls God’s shekinah glory in the OT"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:4–5",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Moses and Elijah both saw God reveal himself to them on a mountain"
+        },
+        {
+          "type": "bullet",
+          "text": "Moses also shone from God’s reflected glory, but it was not his own (Exodus 34:29-35). Jesus’ radiance was from His own glory"
+        },
+        {
+          "type": "bullet",
+          "text": "Luke 9:31 tells us that they were talking to Jesus about his coming death"
+        },
+        {
+          "type": "bullet",
+          "text": "Luke 9:32 says the disciples were sleeping and they awoke and saw HIS glory, and the two men that were with him."
+        },
+        {
+          "type": "bullet",
+          "text": "Moses represents the law; Elijah represents the prophets"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAC"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Their appearance to Jesus suggests that the law and the prophets bear witness to him and that he is the fulfillment of the ancient Scriptures.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "NAC"
+        },
+        {
+          "type": "paragraph",
+          "text": "“Both Moses and Elijah are associated with high mountains, Moses with Mt. Sinai (e.g., Exod 19) and Elijah with Mt. Horeb (1 Kgs 19). Both men underwent transformations, Moses when his face shown with reflected glory (Exod 34:29–35) and Elijah when he was taken up to heaven in a chariot of fire (2 Kgs 2:11).”"
+        },
+        {
+          "type": "heading",
+          "text": "Moses",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "God gave the law through moses"
+        },
+        {
+          "type": "bullet",
+          "text": "Encountered God’s glory on Mt. Sinai - Exodus 33:18-23; Exodus 34:5-9"
+        },
+        {
+          "type": "bullet",
+          "text": "Moses begs to see God’s glory, and God promises to reveal Himself, although Moses can’t see His face Exodus 33:18"
+        },
+        {
+          "type": "bullet",
+          "text": "the LORD descends on a cloud on top of the mountain, stands with Him there, and the LORD proclaims the name of the LORD"
+        },
+        {
+          "type": "bullet",
+          "text": "Exodus 33:5-9"
+        },
+        {
+          "type": "bullet",
+          "text": "Moses’ face shines when he comes down from the mountain. Exodus 34:29-35"
+        },
+        {
+          "type": "bullet",
+          "text": "God buried Moses - Deut 34:5-6"
+        },
+        {
+          "type": "heading",
+          "text": "Elijah",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Representative of the prophets"
+        },
+        {
+          "type": "bullet",
+          "text": "Did not die, but was taken up into heaven - 2 Kings 2:11"
+        },
+        {
+          "type": "bullet",
+          "text": "Encountered God on Mt. Horeb (same as Sinai) I Kings 19:8-18"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:6–8",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Deut 18:15 - the Prophet foretold by Moses—“unto him shall ye hearken”"
+        },
+        {
+          "type": "bullet",
+          "text": "Peter wanted to make three tabernacles honoring all three of them. The Father then singles out Jesus— “Hear him”"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus is not just another messenger or prophet—He is the ultimate revelation of the glory of God. Hebrews 1:1–2; Hebrews 3:5–6"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:9",
+          "level": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "The disciples seemed to have not fully understood the transfiguration, so they were asked to keep silence. Peter eventually realizes it 2 Peter 1:16-21"
+        },
+        {
+          "type": "paragraph",
+          "text": "The transfiguration was a glimpse of Jesus’ glory. Suffering preceded the future glory that will be fully realized in the Second Coming. Mark 8:38"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:10",
+          "level": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "They had just seen the glory of Jesus revealed, so it’s understandable that they were confused that Jesus was speaking of his death."
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:11",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Indication of the authority in their day of scribal tradition"
+        },
+        {
+          "type": "paragraph",
+          "text": "Elijah’s coming is taught in Malachi 3:1, 4:4-6. NAC - “We should note that Malachi did not mention the Messiah per se; Malachi expected Elijah to come before the Day of the Lord’s judgment (Mal 4:5).” This could possibly be fully fulfilled in Revelation 11"
+        },
+        {
+          "type": "paragraph",
+          "text": "Jesus pointed out that the Scriptures also taught that the Messiah must suffer. Likely referring to Isaiah 52:13-53:12"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:12",
+          "level": 4
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus emphasizes that Scripture teaches that the Son of Man must suffer"
+        },
+        {
+          "type": "bullet",
+          "text": "He’s continually teaching them about His suffering. Repetition is the key to learning"
+        },
+        {
+          "type": "heading",
+          "text": "Mark 9:13",
+          "level": 4
+        },
+        {
+          "type": "paragraph",
+          "text": "Matthew 17:13 - Jesus is talking about John the Baptist. John was not literally Elijah reincarnated (John 1:21) but he came in the spirit and power of Elijah Luke 1:17"
+        },
+        {
+          "type": "paragraph",
+          "text": "Elijah and John the Baptist experienced similar opposition. Both confronted wicked kings and were persecuted by the kings' wives because of their faithfulness to God's Word. However, whereas Elijah escaped Jezebel's murderous intentions, John was put to death through the influence of Herodias."
+        },
+        {
+          "type": "heading",
+          "text": "Lesson | What the Transfiguration Shows Us"
+        },
+        {
+          "type": "paragraph",
+          "text": "Intro: We have just begun a new section in the book of Mark. From 9:1-10:52, Jesus is now setting His face toward Jerusalem, and He is on His way there with His disciples. Throughout this section, Jesus continues teaching His disciples about His true mission—that He would suffer."
+        },
+        {
+          "type": "paragraph",
+          "text": "Last week, we learned about Peter’s amazing confession—Jesus is the Messiah! Right after that, what does Jesus begin teaching the disciples? He taught them that He would suffer. Remember that this was not the disciples expectations of the Messiah. They thought the Messiah was going to come right away and deliver them politically and restore the Kingdom! But Jesus began to teach them about His suffering. But we are about to see in this story, that Jesus’ suffering does not negate His glory."
+        },
+        {
+          "type": "paragraph",
+          "text": "Read Mark 9:1-13"
+        },
+        {
+          "type": "paragraph",
+          "text": "After calling the crowd and His disciples to follow Him, Jesus makes a remarkable prediction: “There be some of them that stand here, which shall not taste of death, till they have seen the kingdom of God come with power.”"
+        },
+        {
+          "type": "paragraph",
+          "text": "What did Jesus mean by this? Some have interpreted His words as a prediction that His second coming would occur within the lifetime of some of those standing before Him. Since His second coming has not yet occurred, they conclude that Jesus made a false prediction."
+        },
+        {
+          "type": "paragraph",
+          "text": "Of course, we believe that Jesus' words are true. But how should we understand this statement? What event could Jesus have been referring to when He spoke of the kingdom of God coming with power?"
+        },
+        {
+          "type": "question",
+          "text": "ASK: What event could Jesus have been referring to when He spoke of the kingdom of God coming with power?"
+        },
+        {
+          "type": "paragraph",
+          "text": "I, along with many others, believe this refers to what happens right after Jesus says this. Matthew, Mark, and Luke all place the Transfiguration, which is what this event is called, right after Jesus words here. This was an amazing event that three of the disciples, who were in the crowd that Jesus was talking to, were able to witness."
+        },
+        {
+          "type": "paragraph",
+          "text": "The Transfiguration is one of the coolest passages in Mark. There are so many neat details in this story, but more importantly is what this passage shows us. There are three things"
+        },
+        {
+          "type": "heading",
+          "text": "The Glory of Jesus vv. 2–4"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus takes His inner circle—Peter, James, and John—up a high mountain, and is transfigured before them."
+        },
+        {
+          "type": "bullet",
+          "text": "Transfigured—to change appearance"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus begins to shine with an intense brightness before them— connection to God’s glory that shines"
+        },
+        {
+          "type": "bullet",
+          "text": "God's glory is the greatness, majesty, beauty, and perfection of who God is, made manifest. It is the outward display of His intrinsic excellence."
+        },
+        {
+          "type": "bullet",
+          "text": "Moses and Elijah appear"
+        },
+        {
+          "type": "bullet",
+          "text": "Moses represents the Law, Elijah represents the Prophets"
+        },
+        {
+          "type": "bullet",
+          "text": "Both of these men encountered God on Mt. Sinai (Horeb) (Exodus 33–34; 1 Kings 19:8–18)"
+        },
+        {
+          "type": "bullet",
+          "text": "Luke 9:30-31 tells us that they were talking to Jesus about His death."
+        },
+        {
+          "type": "heading",
+          "text": "The Supremacy of Jesus vv. 5–8"
+        },
+        {
+          "type": "bullet",
+          "text": "Matthew tells us that the disciples were asleep, and when they woke up they saw the three men standing together"
+        },
+        {
+          "type": "bullet",
+          "text": "Peter wanted to make a tabernacle for all three of them, either as a way to prolong the experience or as a way to honor all three of them"
+        },
+        {
+          "type": "bullet",
+          "text": "A cloud overshadows the mountain, similar to Moses’ experience (Exodus 34:5) and God speaks"
+        },
+        {
+          "type": "bullet",
+          "text": "The Father singles out Jesus, and calls for them to listen to Him. Heb. 1:1-3"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus is not just another divine messenger, He is the ultimate revelation of God."
+        },
+        {
+          "type": "bullet",
+          "text": "Moses’ face reflected God’s glory, but Jesus radiates His own glory."
+        },
+        {
+          "type": "heading",
+          "text": "The Suffering of Jesus (vv. 9–13)"
+        },
+        {
+          "type": "bullet",
+          "text": "The disciples, having just witnessed Jesus' glory, are confused by His teaching concerning His death and resurrection."
+        },
+        {
+          "type": "bullet",
+          "text": "Perhaps with Elijah's appearance still on their minds, the disciples ask Jesus about the scribes' teaching concerning Elijah's coming."
+        },
+        {
+          "type": "bullet",
+          "text": "Malachi 4:4–6 teaches that Elijah will come before the great and dreadful Day of the Lord. This may have a future fulfillment in Revelation 11:3–12."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus affirms the teaching concerning Elijah's coming but reminds the disciples that Scripture also teaches that the Messiah must suffer (Isaiah 53)."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus explains that the prophecy concerning Elijah was fulfilled in the ministry of John the Baptist (Matthew 17:13). John came in the spirit and power of Elijah (Luke 1:17)."
+        },
+        {
+          "type": "bullet",
+          "text": "Just as John the Baptist was rejected and suffered, Jesus would also be rejected and suffer."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus’ suffering is not a contradiction to His glory, but a necessary part of His mission to save us."
+        },
+        {
+          "type": "paragraph",
+          "text": "The transfiguration shows us the glory, supremacy, and suffering of Jesus. Wouldn’t it be amazing to have witnessed this, or maybe talked with one of the disciples who saw it? Well, Peter actually mentions this in 2 Peter 1:16-21. The Transfiguration taught Peter that:"
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus truly is the glorious Son of God."
+        },
+        {
+          "type": "bullet",
+          "text": "Jesus' future coming in power and glory is certain."
+        },
+        {
+          "type": "bullet",
+          "text": "The Scriptures are trustworthy."
+        },
+        {
+          "type": "bullet",
+          "text": "Christ's suffering and death did not invalidate the promises concerning His future kingdom."
+        },
+        {
+          "type": "application",
+          "text": "Application: Today’s application that I want to focus on is simple. Because we know Who Jesus is, let us obey the command of the Father and listen to Him. Do you realize the supreme place of Jesus in your own life? Do you strive to listen and obey what He teaches?"
+        },
+        {
+          "type": "heading",
+          "text": "Moses’ encounter with God"
+        },
+        {
+          "type": "bullet",
+          "text": "Moses asked to see God's glory (Exodus 33:18)."
+        },
+        {
+          "type": "bullet",
+          "text": "God told Moses he could not see His face and live (Exodus 33:20)."
+        },
+        {
+          "type": "bullet",
+          "text": "God descended in a cloud on Mount Sinai (Exodus 34:5)."
+        },
+        {
+          "type": "bullet",
+          "text": "God proclaimed “the name of the LORD” (Exodus 34:5–7)."
+        },
+        {
+          "type": "bullet",
+          "text": "Moses' face shone after encountering God (Exodus 34:29–35)."
+        }
+      ],
+      "manuscript": [
+        "Preliminary observations",
+        "Mark 9:1",
+        "This is said within the context of the end of ch8. Jesus is talking to the disciples and the crowd. There were people present in the group he was talking to who would not die until they saw the Kingdom of God come with power.",
+        "a lot of suggestions as to interpretations for what this means. I believe it’s most likely one of two options. The resurrection of Jesus and the transfiguration.",
+        "Mark 9:2",
+        "Jesus takes the inner circle - Peter, James, and John",
+        "“High Mountain” - who else saw God’s glory on a mountain?",
+        "Transfigured means changed in appearance. v3 describes the change",
+        "Mark 9:3",
+        "shining - intense brightness. Recalls God’s shekinah glory in the OT",
+        "Mark 9:4–5",
+        "Moses and Elijah both saw God reveal himself to them on a mountain",
+        "Moses also shone from God’s reflected glory, but it was not his own (Exodus 34:29-35). Jesus’ radiance was from His own glory",
+        "Luke 9:31 tells us that they were talking to Jesus about his coming death",
+        "Luke 9:32 says the disciples were sleeping and they awoke and saw HIS glory, and the two men that were with him.",
+        "Moses represents the law; Elijah represents the prophets",
+        "NAC",
+        "“Their appearance to Jesus suggests that the law and the prophets bear witness to him and that he is the fulfillment of the ancient Scriptures.”",
+        "NAC",
+        "“Both Moses and Elijah are associated with high mountains, Moses with Mt. Sinai (e.g., Exod 19) and Elijah with Mt. Horeb (1 Kgs 19). Both men underwent transformations, Moses when his face shown with reflected glory (Exod 34:29–35) and Elijah when he was taken up to heaven in a chariot of fire (2 Kgs 2:11).”",
+        "Moses",
+        "God gave the law through moses",
+        "Encountered God’s glory on Mt. Sinai - Exodus 33:18-23; Exodus 34:5-9",
+        "Moses begs to see God’s glory, and God promises to reveal Himself, although Moses can’t see His face Exodus 33:18",
+        "the LORD descends on a cloud on top of the mountain, stands with Him there, and the LORD proclaims the name of the LORD",
+        "Exodus 33:5-9",
+        "Moses’ face shines when he comes down from the mountain. Exodus 34:29-35",
+        "God buried Moses - Deut 34:5-6",
+        "Elijah",
+        "Representative of the prophets",
+        "Did not die, but was taken up into heaven - 2 Kings 2:11",
+        "Encountered God on Mt. Horeb (same as Sinai) I Kings 19:8-18",
+        "Mark 9:6–8",
+        "Deut 18:15 - the Prophet foretold by Moses—“unto him shall ye hearken”",
+        "Peter wanted to make three tabernacles honoring all three of them. The Father then singles out Jesus— “Hear him”",
+        "Jesus is not just another messenger or prophet—He is the ultimate revelation of the glory of God. Hebrews 1:1–2; Hebrews 3:5–6",
+        "Mark 9:9",
+        "The disciples seemed to have not fully understood the transfiguration, so they were asked to keep silence. Peter eventually realizes it 2 Peter 1:16-21",
+        "The transfiguration was a glimpse of Jesus’ glory. Suffering preceded the future glory that will be fully realized in the Second Coming. Mark 8:38",
+        "Mark 9:10",
+        "They had just seen the glory of Jesus revealed, so it’s understandable that they were confused that Jesus was speaking of his death.",
+        "Mark 9:11",
+        "Indication of the authority in their day of scribal tradition",
+        "Elijah’s coming is taught in Malachi 3:1, 4:4-6. NAC - “We should note that Malachi did not mention the Messiah per se; Malachi expected Elijah to come before the Day of the Lord’s judgment (Mal 4:5).” This could possibly be fully fulfilled in Revelation 11",
+        "Jesus pointed out that the Scriptures also taught that the Messiah must suffer. Likely referring to Isaiah 52:13-53:12",
+        "Mark 9:12",
+        "Jesus emphasizes that Scripture teaches that the Son of Man must suffer",
+        "He’s continually teaching them about His suffering. Repetition is the key to learning",
+        "Mark 9:13",
+        "Matthew 17:13 - Jesus is talking about John the Baptist. John was not literally Elijah reincarnated (John 1:21) but he came in the spirit and power of Elijah Luke 1:17",
+        "Elijah and John the Baptist experienced similar opposition. Both confronted wicked kings and were persecuted by the kings' wives because of their faithfulness to God's Word. However, whereas Elijah escaped Jezebel's murderous intentions, John was put to death through the influence of Herodias.",
+        "Lesson | What the Transfiguration Shows Us",
+        "Intro: We have just begun a new section in the book of Mark. From 9:1-10:52, Jesus is now setting His face toward Jerusalem, and He is on His way there with His disciples. Throughout this section, Jesus continues teaching His disciples about His true mission—that He would suffer.",
+        "Last week, we learned about Peter’s amazing confession—Jesus is the Messiah! Right after that, what does Jesus begin teaching the disciples? He taught them that He would suffer. Remember that this was not the disciples expectations of the Messiah. They thought the Messiah was going to come right away and deliver them politically and restore the Kingdom! But Jesus began to teach them about His suffering. But we are about to see in this story, that Jesus’ suffering does not negate His glory.",
+        "Read Mark 9:1-13",
+        "After calling the crowd and His disciples to follow Him, Jesus makes a remarkable prediction: “There be some of them that stand here, which shall not taste of death, till they have seen the kingdom of God come with power.”",
+        "What did Jesus mean by this? Some have interpreted His words as a prediction that His second coming would occur within the lifetime of some of those standing before Him. Since His second coming has not yet occurred, they conclude that Jesus made a false prediction.",
+        "Of course, we believe that Jesus' words are true. But how should we understand this statement? What event could Jesus have been referring to when He spoke of the kingdom of God coming with power?",
+        "ASK: What event could Jesus have been referring to when He spoke of the kingdom of God coming with power?",
+        "I, along with many others, believe this refers to what happens right after Jesus says this. Matthew, Mark, and Luke all place the Transfiguration, which is what this event is called, right after Jesus words here. This was an amazing event that three of the disciples, who were in the crowd that Jesus was talking to, were able to witness.",
+        "The Transfiguration is one of the coolest passages in Mark. There are so many neat details in this story, but more importantly is what this passage shows us. There are three things",
+        "The Glory of Jesus vv. 2–4",
+        "Jesus takes His inner circle—Peter, James, and John—up a high mountain, and is transfigured before them.",
+        "Transfigured—to change appearance",
+        "Jesus begins to shine with an intense brightness before them— connection to God’s glory that shines",
+        "God's glory is the greatness, majesty, beauty, and perfection of who God is, made manifest. It is the outward display of His intrinsic excellence.",
+        "Moses and Elijah appear",
+        "Moses represents the Law, Elijah represents the Prophets",
+        "Both of these men encountered God on Mt. Sinai (Horeb) (Exodus 33–34; 1 Kings 19:8–18)",
+        "Luke 9:30-31 tells us that they were talking to Jesus about His death.",
+        "The Supremacy of Jesus vv. 5–8",
+        "Matthew tells us that the disciples were asleep, and when they woke up they saw the three men standing together",
+        "Peter wanted to make a tabernacle for all three of them, either as a way to prolong the experience or as a way to honor all three of them",
+        "A cloud overshadows the mountain, similar to Moses’ experience (Exodus 34:5) and God speaks",
+        "The Father singles out Jesus, and calls for them to listen to Him. Heb. 1:1-3",
+        "Jesus is not just another divine messenger, He is the ultimate revelation of God.",
+        "Moses’ face reflected God’s glory, but Jesus radiates His own glory.",
+        "The Suffering of Jesus (vv. 9–13)",
+        "The disciples, having just witnessed Jesus' glory, are confused by His teaching concerning His death and resurrection.",
+        "Perhaps with Elijah's appearance still on their minds, the disciples ask Jesus about the scribes' teaching concerning Elijah's coming.",
+        "Malachi 4:4–6 teaches that Elijah will come before the great and dreadful Day of the Lord. This may have a future fulfillment in Revelation 11:3–12.",
+        "Jesus affirms the teaching concerning Elijah's coming but reminds the disciples that Scripture also teaches that the Messiah must suffer (Isaiah 53).",
+        "Jesus explains that the prophecy concerning Elijah was fulfilled in the ministry of John the Baptist (Matthew 17:13). John came in the spirit and power of Elijah (Luke 1:17).",
+        "Just as John the Baptist was rejected and suffered, Jesus would also be rejected and suffer.",
+        "Jesus’ suffering is not a contradiction to His glory, but a necessary part of His mission to save us.",
+        "The transfiguration shows us the glory, supremacy, and suffering of Jesus. Wouldn’t it be amazing to have witnessed this, or maybe talked with one of the disciples who saw it? Well, Peter actually mentions this in 2 Peter 1:16-21. The Transfiguration taught Peter that:",
+        "Jesus truly is the glorious Son of God.",
+        "Jesus' future coming in power and glory is certain.",
+        "The Scriptures are trustworthy.",
+        "Christ's suffering and death did not invalidate the promises concerning His future kingdom.",
+        "Application: Today’s application that I want to focus on is simple. Because we know Who Jesus is, let us obey the command of the Father and listen to Him. Do you realize the supreme place of Jesus in your own life? Do you strive to listen and obey what He teaches?",
+        "Moses’ encounter with God",
+        "Moses asked to see God's glory (Exodus 33:18).",
+        "God told Moses he could not see His face and live (Exodus 33:20).",
+        "God descended in a cloud on Mount Sinai (Exodus 34:5).",
+        "God proclaimed “the name of the LORD” (Exodus 34:5–7).",
+        "Moses' face shone after encountering God (Exodus 34:29–35)."
+      ]
+    },
+    {
       "id": "a-faith-that-doubts",
       "title": "A Faith that Doubts",
       "passage": "Mark 9:14-29",
@@ -7809,6 +8443,107 @@ window.STUDY = {
     "Mark 9:28": "And when he was come into the house, his disciples asked him privately, Why could not we cast him out?",
     "Mark 9:29": "And he said unto them, This kind can come forth by nothing, but by prayer and fasting.",
     "Matthew 17:20": "And Jesus said unto them, Because of your unbelief: for verily I say unto you, If ye have faith as a grain of mustard seed, ye shall say unto this mountain, Remove hence to yonder place; and it shall remove; and nothing shall be impossible unto you.",
-    "1 Peter 5:7": "Casting all your care upon him; for he careth for you."
+    "1 Peter 5:7": "Casting all your care upon him; for he careth for you.",
+    "1 Kings 19:8": "And he arose, and did eat and drink, and went in the strength of that meat forty days and forty nights unto Horeb the mount of God.",
+    "1 Kings 19:9": "And he came thither unto a cave, and lodged there; and, behold, the word of the LORD came to him, and he said unto him, What doest thou here, Elijah?",
+    "1 Kings 19:10": "And he said, I have been very jealous for the LORD God of hosts: for the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.",
+    "1 Kings 19:11": "And he said, Go forth, and stand upon the mount before the LORD . And, behold, the LORD passed by, and a great and strong wind rent the mountains, and brake in pieces the rocks before the LORD ; but the LORD was not in the wind: and after the wind an earthquake; but the LORD was not in the earthquake:",
+    "1 Kings 19:12": "And after the earthquake a fire; but the LORD was not in the fire: and after the fire a still small voice.",
+    "1 Kings 19:13": "And it was so , when Elijah heard it , that he wrapped his face in his mantle, and went out, and stood in the entering in of the cave. And, behold, there came a voice unto him, and said, What doest thou here, Elijah?",
+    "1 Kings 19:14": "And he said, I have been very jealous for the LORD God of hosts: because the children of Israel have forsaken thy covenant, thrown down thine altars, and slain thy prophets with the sword; and I, even I only, am left; and they seek my life, to take it away.",
+    "1 Kings 19:15": "And the LORD said unto him, Go, return on thy way to the wilderness of Damascus: and when thou comest, anoint Hazael to be king over Syria:",
+    "1 Kings 19:16": "And Jehu the son of Nimshi shalt thou anoint to be king over Israel: and Elisha the son of Shaphat of Abel-meholah shalt thou anoint to be prophet in thy room.",
+    "1 Kings 19:17": "And it shall come to pass, that him that escapeth the sword of Hazael shall Jehu slay: and him that escapeth from the sword of Jehu shall Elisha slay.",
+    "1 Kings 19:18": "Yet I have left me seven thousand in Israel, all the knees which have not bowed unto Baal, and every mouth which hath not kissed him.",
+    "2 Peter 1:16": "For we have not followed cunningly devised fables, when we made known unto you the power and coming of our Lord Jesus Christ, but were eyewitnesses of his majesty.",
+    "2 Peter 1:17": "For he received from God the Father honour and glory, when there came such a voice to him from the excellent glory, This is my beloved Son, in whom I am well pleased.",
+    "2 Peter 1:18": "And this voice which came from heaven we heard, when we were with him in the holy mount.",
+    "2 Peter 1:19": "We have also a more sure word of prophecy; whereunto ye do well that ye take heed, as unto a light that shineth in a dark place, until the day dawn, and the day star arise in your hearts:",
+    "2 Peter 1:20": "Knowing this first, that no prophecy of the scripture is of any private interpretation.",
+    "2 Peter 1:21": "For the prophecy came not in old time by the will of man: but holy men of God spake as they were moved by the Holy Ghost.",
+    "2 Kings 2:11": "And it came to pass, as they still went on, and talked, that, behold, there appeared a chariot of fire, and horses of fire, and parted them both asunder; and Elijah went up by a whirlwind into heaven.",
+    "Deuteronomy 18:15": "The LORD thy God will raise up unto thee a Prophet from the midst of thee, of thy brethren, like unto me; unto him ye shall hearken;",
+    "Deuteronomy 34:5": "So Moses the servant of the LORD died there in the land of Moab, according to the word of the LORD .",
+    "Deuteronomy 34:6": "And he buried him in a valley in the land of Moab, over against Beth-peor: but no man knoweth of his sepulchre unto this day.",
+    "Exodus 19:16": "And it came to pass on the third day in the morning, that there were thunders and lightnings, and a thick cloud upon the mount, and the voice of the trumpet exceeding loud; so that all the people that was in the camp trembled.",
+    "Exodus 19:17": "And Moses brought forth the people out of the camp to meet with God; and they stood at the nether part of the mount.",
+    "Exodus 19:18": "And mount Sinai was altogether on a smoke, because the LORD descended upon it in fire: and the smoke thereof ascended as the smoke of a furnace, and the whole mount quaked greatly.",
+    "Exodus 19:19": "And when the voice of the trumpet sounded long, and waxed louder and louder, Moses spake, and God answered him by a voice.",
+    "Exodus 19:20": "And the LORD came down upon mount Sinai, on the top of the mount: and the LORD called Moses up to the top of the mount; and Moses went up.",
+    "Exodus 33:5": "For the LORD had said unto Moses, Say unto the children of Israel, Ye are a stiffnecked people: I will come up into the midst of thee in a moment, and consume thee: therefore now put off thy ornaments from thee, that I may know what to do unto thee.",
+    "Exodus 33:6": "And the children of Israel stripped themselves of their ornaments by the mount Horeb.",
+    "Exodus 33:7": "And Moses took the tabernacle, and pitched it without the camp, afar off from the camp, and called it the Tabernacle of the congregation. And it came to pass, that every one which sought the LORD went out unto the tabernacle of the congregation, which was without the camp.",
+    "Exodus 33:8": "And it came to pass, when Moses went out unto the tabernacle, that all the people rose up, and stood every man at his tent door, and looked after Moses, until he was gone into the tabernacle.",
+    "Exodus 33:9": "And it came to pass, as Moses entered into the tabernacle, the cloudy pillar descended, and stood at the door of the tabernacle, and the LORD talked with Moses.",
+    "Exodus 33:18": "And he said, I beseech thee, shew me thy glory.",
+    "Exodus 33:19": "And he said, I will make all my goodness pass before thee, and I will proclaim the name of the LORD before thee; and will be gracious to whom I will be gracious, and will shew mercy on whom I will shew mercy.",
+    "Exodus 33:20": "And he said, Thou canst not see my face: for there shall no man see me, and live.",
+    "Exodus 33:21": "And the LORD said, Behold, there is a place by me, and thou shalt stand upon a rock:",
+    "Exodus 33:22": "And it shall come to pass, while my glory passeth by, that I will put thee in a clift of the rock, and will cover thee with my hand while I pass by:",
+    "Exodus 33:23": "And I will take away mine hand, and thou shalt see my back parts: but my face shall not be seen.",
+    "Exodus 34:5": "And the LORD descended in the cloud, and stood with him there, and proclaimed the name of the LORD .",
+    "Exodus 34:6": "And the LORD passed by before him, and proclaimed, The LORD , The LORD God, merciful and gracious, longsuffering, and abundant in goodness and truth,",
+    "Exodus 34:7": "Keeping mercy for thousands, forgiving iniquity and transgression and sin, and that will by no means clear the guilty; visiting the iniquity of the fathers upon the children, and upon the children’s children, unto the third and to the fourth generation .",
+    "Exodus 34:8": "And Moses made haste, and bowed his head toward the earth, and worshipped.",
+    "Exodus 34:9": "And he said, If now I have found grace in thy sight, O Lord, let my Lord, I pray thee, go among us; for it is a stiffnecked people; and pardon our iniquity and our sin, and take us for thine inheritance.",
+    "Exodus 34:29": "And it came to pass, when Moses came down from mount Sinai with the two tables of testimony in Moses’ hand, when he came down from the mount, that Moses wist not that the skin of his face shone while he talked with him.",
+    "Exodus 34:30": "And when Aaron and all the children of Israel saw Moses, behold, the skin of his face shone; and they were afraid to come nigh him.",
+    "Exodus 34:31": "And Moses called unto them; and Aaron and all the rulers of the congregation returned unto him: and Moses talked with them.",
+    "Exodus 34:32": "And afterward all the children of Israel came nigh: and he gave them in commandment all that the LORD had spoken with him in mount Sinai.",
+    "Exodus 34:33": "And till Moses had done speaking with them, he put a vail on his face.",
+    "Exodus 34:34": "But when Moses went in before the LORD to speak with him, he took the vail off, until he came out. And he came out, and spake unto the children of Israel that which he was commanded.",
+    "Exodus 34:35": "And the children of Israel saw the face of Moses, that the skin of Moses’ face shone: and Moses put the vail upon his face again, until he went in to speak with him.",
+    "Hebrews 1:1": "God, who at sundry times and in divers manners spake in time past unto the fathers by the prophets,",
+    "Hebrews 1:2": "Hath in these last days spoken unto us by his Son, whom he hath appointed heir of all things, by whom also he made the worlds;",
+    "Hebrews 1:3": "Who being the brightness of his glory, and the express image of his person, and upholding all things by the word of his power, when he had by himself purged our sins, sat down on the right hand of the Majesty on high;",
+    "Hebrews 3:5": "And Moses verily was faithful in all his house, as a servant, for a testimony of those things which were to be spoken after;",
+    "Hebrews 3:6": "But Christ as a son over his own house; whose house are we, if we hold fast the confidence and the rejoicing of the hope firm unto the end.",
+    "Isaiah 52:13": "Behold, my servant shall deal prudently, he shall be exalted and extolled, and be very high.",
+    "Isaiah 52:14": "As many were astonied at thee; his visage was so marred more than any man, and his form more than the sons of men:",
+    "Isaiah 52:15": "So shall he sprinkle many nations; the kings shall shut their mouths at him: for that which had not been told them shall they see; and that which they had not heard shall they consider.",
+    "Isaiah 53:1": "Who hath believed our report? and to whom is the arm of the LORD revealed?",
+    "Isaiah 53:2": "For he shall grow up before him as a tender plant, and as a root out of a dry ground: he hath no form nor comeliness; and when we shall see him, there is no beauty that we should desire him.",
+    "Isaiah 53:3": "He is despised and rejected of men; a man of sorrows, and acquainted with grief: and we hid as it were our faces from him; he was despised, and we esteemed him not.",
+    "Isaiah 53:4": "Surely he hath borne our griefs, and carried our sorrows: yet we did esteem him stricken, smitten of God, and afflicted.",
+    "Isaiah 53:5": "But he was wounded for our transgressions, he was bruised for our iniquities: the chastisement of our peace was upon him; and with his stripes we are healed.",
+    "Isaiah 53:6": "All we like sheep have gone astray; we have turned every one to his own way; and the LORD hath laid on him the iniquity of us all.",
+    "Isaiah 53:7": "He was oppressed, and he was afflicted, yet he opened not his mouth: he is brought as a lamb to the slaughter, and as a sheep before her shearers is dumb, so he openeth not his mouth.",
+    "Isaiah 53:8": "He was taken from prison and from judgment: and who shall declare his generation? for he was cut off out of the land of the living: for the transgression of my people was he stricken.",
+    "Isaiah 53:9": "And he made his grave with the wicked, and with the rich in his death; because he had done no violence, neither was any deceit in his mouth.",
+    "Isaiah 53:10": "Yet it pleased the LORD to bruise him; he hath put him to grief: when thou shalt make his soul an offering for sin, he shall see his seed, he shall prolong his days, and the pleasure of the LORD shall prosper in his hand.",
+    "Isaiah 53:11": "He shall see of the travail of his soul, and shall be satisfied: by his knowledge shall my righteous servant justify many; for he shall bear their iniquities.",
+    "Isaiah 53:12": "Therefore will I divide him a portion with the great, and he shall divide the spoil with the strong; because he hath poured out his soul unto death: and he was numbered with the transgressors; and he bare the sin of many, and made intercession for the transgressors.",
+    "John 1:21": "And they asked him, What then? Art thou Elias? And he saith, I am not. Art thou that prophet? And he answered, No.",
+    "Luke 1:17": "And he shall go before him in the spirit and power of Elias, to turn the hearts of the fathers to the children, and the disobedient to the wisdom of the just; to make ready a people prepared for the Lord.",
+    "Luke 9:30": "And, behold, there talked with him two men, which were Moses and Elias:",
+    "Luke 9:31": "Who appeared in glory, and spake of his decease which he should accomplish at Jerusalem.",
+    "Luke 9:32": "But Peter and they that were with him were heavy with sleep: and when they were awake, they saw his glory, and the two men that stood with him.",
+    "Malachi 4:4": "Remember ye the law of Moses my servant, which I commanded unto him in Horeb for all Israel, with the statutes and judgments.",
+    "Malachi 4:5": "Behold, I will send you Elijah the prophet before the coming of the great and dreadful day of the LORD :",
+    "Malachi 4:6": "And he shall turn the heart of the fathers to the children, and the heart of the children to their fathers, lest I come and smite the earth with a curse.",
+    "Mark 9:1": "And he said unto them, Verily I say unto you, That there be some of them that stand here, which shall not taste of death, till they have seen the kingdom of God come with power.",
+    "Mark 9:2": "And after six days Jesus taketh with him Peter, and James, and John, and leadeth them up into an high mountain apart by themselves: and he was transfigured before them.",
+    "Mark 9:3": "And his raiment became shining, exceeding white as snow; so as no fuller on earth can white them.",
+    "Mark 9:4": "And there appeared unto them Elias with Moses: and they were talking with Jesus.",
+    "Mark 9:5": "And Peter answered and said to Jesus, Master, it is good for us to be here: and let us make three tabernacles; one for thee, and one for Moses, and one for Elias.",
+    "Mark 9:6": "For he wist not what to say; for they were sore afraid.",
+    "Mark 9:7": "And there was a cloud that overshadowed them: and a voice came out of the cloud, saying, This is my beloved Son: hear him.",
+    "Mark 9:8": "And suddenly, when they had looked round about, they saw no man any more, save Jesus only with themselves.",
+    "Mark 9:9": "And as they came down from the mountain, he charged them that they should tell no man what things they had seen, till the Son of man were risen from the dead.",
+    "Mark 9:10": "And they kept that saying with themselves, questioning one with another what the rising from the dead should mean.",
+    "Mark 9:11": "And they asked him, saying, Why say the scribes that Elias must first come?",
+    "Mark 9:12": "And he answered and told them, Elias verily cometh first, and restoreth all things; and how it is written of the Son of man, that he must suffer many things, and be set at nought.",
+    "Mark 9:13": "But I say unto you, That Elias is indeed come, and they have done unto him whatsoever they listed, as it is written of him.",
+    "Matthew 17:13": "Then the disciples understood that he spake unto them of John the Baptist.",
+    "Revelation 11:3": "And I will give power unto my two witnesses, and they shall prophesy a thousand two hundred and threescore days, clothed in sackcloth.",
+    "Revelation 11:4": "These are the two olive trees, and the two candlesticks standing before the God of the earth.",
+    "Revelation 11:5": "And if any man will hurt them, fire proceedeth out of their mouth, and devoureth their enemies: and if any man will hurt them, he must in this manner be killed.",
+    "Revelation 11:6": "These have power to shut heaven, that it rain not in the days of their prophecy: and have power over waters to turn them to blood, and to smite the earth with all plagues, as often as they will.",
+    "Revelation 11:7": "And when they shall have finished their testimony, the beast that ascendeth out of the bottomless pit shall make war against them, and shall overcome them, and kill them.",
+    "Revelation 11:8": "And their dead bodies shall lie in the street of the great city, which spiritually is called Sodom and Egypt, where also our Lord was crucified.",
+    "Revelation 11:9": "And they of the people and kindreds and tongues and nations shall see their dead bodies three days and an half, and shall not suffer their dead bodies to be put in graves.",
+    "Revelation 11:10": "And they that dwell upon the earth shall rejoice over them, and make merry, and shall send gifts one to another; because these two prophets tormented them that dwelt on the earth.",
+    "Revelation 11:11": "And after three days and an half the Spirit of life from God entered into them, and they stood upon their feet; and great fear fell upon them which saw them.",
+    "Revelation 11:12": "And they heard a great voice from heaven saying unto them, Come up hither. And they ascended up to heaven in a cloud; and their enemies beheld them."
   }
 };
