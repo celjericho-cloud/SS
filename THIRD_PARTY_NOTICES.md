@@ -4,6 +4,6 @@ Scripture: King James Version (KJV), sourced from [thiagobodruk/bible](https://g
 
 The source repository's license is reproduced in `KJV-DATA-LICENSE.txt`.
 
-Typography uses system sans-serif and Georgia/Times New Roman fonts already available on the reader's device. There are no bundled third-party fonts, images, or JavaScript libraries.
+Typography uses Cormorant Garamond, Lora, and Nunito Sans, loaded from Google Fonts. Those families are licensed under the SIL Open Font License. There are no bundled third-party images or JavaScript libraries.
 
 Lesson material is adapted from the user-provided Book of Mark Series PDF. Ownership remains with the original author. No blanket open-source license is applied to the teaching material.
